@@ -32,7 +32,10 @@ A Data entrada · B Pesquisa · C Nome · D Categoria · E Localidade · F Morad
 
 - **Prioridade (N)**, calculada ao importar, de 0 a 100: sem site 40, só redes 30, com site 10; mais as reviews (50+ 25, 20 a 49 18, 10 a 19 12, 5 a 9 6); mais a nota (4,5+ 15, 4,0 a 4,4 8); mais e-mail encontrado 10; mais telemóvel 10.
 - **Tratado (O):** "Não" ao importar; "Sim: lead" quando passa para Leads; "Sim: descartado" quando é eliminado (site bom, fechado, cadeia, duplicado, sem telefone).
-- Nunca importes um negócio que já esteja em Stock ou Leads (compara nome e telefone).
+- Nunca importes um negócio que já esteja em Stock, em Leads ou em `sistema/descartados.csv` (compara place_id, nome e telefone).
+- Só entram no Stock os leads bons. Os descartados vão para `sistema/descartados.csv` (place_id, nome, telefone, motivo, ficheiro), para não voltarem a entrar.
+- A ferramenta `sistema/ferramentas/importar_outscraper.py` faz a importação: junta as linhas repetidas do mesmo negócio, filtra pela zona (código postal), pelo nicho (categorias do Google) e por cadeias, limpa e-mails de rodapé (centros de arbitragem, etc.) e calcula a prioridade. Revê sempre a lista final à mão antes de escrever na folha.
+- Zona por código postal (3 primeiros dígitos): 350, 351 Viseu; 352 Nelas; 353 Mangualde; 355 Penalva do Castelo; 356 Sátão; 360 Castro Daire; 366 São Pedro do Sul; 367 Vouzela; 368 Oliveira de Frades; 346, 347 Tondela; 344 Santa Comba Dão; 343 Carregal do Sal.
 
 ### Passos de cada dia
 
