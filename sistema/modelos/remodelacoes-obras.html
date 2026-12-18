@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Remodelações Exemplo, Viseu (prévia de demonstração)</title>
+<meta name="claude:search" content="Prévia de demonstração de um site para uma empresa fictícia de remodelações em Viseu. Abre com a fotografia de uma cozinha remodelada numa casa de granito ao lado de um painel azul-ardósia com o formulário de pedido de orçamento; segue com serviços, etapas da obra, zonas e contactos. Paleta de granito claro, azul-ardósia e amarelo de obra.">
+<style>
+@font-face{font-family:Archivo;src:url(data:font/woff2;base64,{{B64:sistema/fontes/archivo.woff2}}) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--granito:#F3F4F2;--ink:#1C2226;--pedra:#5E6467;--linha:#D6D9D7;--ardosia:#1F3A5F;--ardosia-2:#294B78;--obra:#F2B705;--obra-ink:#2A2100;--sobre:#DCE5F0}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--obra);color:var(--obra-ink)}
+:focus-visible{outline:3px solid var(--obra);outline-offset:3px;border-radius:2px}
+.w{max-width:1200px;margin-inline:auto;padding-inline:24px}
+.icon{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:#C9CED1;font-size:13px;line-height:1.45;padding:8px 24px;text-align:center}
+.demo strong{color:var(--obra);font-weight:600}
+</style>
+<p class="demo"><strong>Prévia gratuita</strong> preparada pela Buscaon para mostrar como o site da Remodelações Exemplo pode ficar. Não é o site oficial.</p>
+<style>
+.marca-agua{position:fixed;inset:0;z-index:40;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='20' y='140' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%2316212A' fill-opacity='0.055'%3EPR%C3%89VIA GRATUITA%3C/text%3E%3C/svg%3E")}
+.selo{position:fixed;left:12px;bottom:84px;z-index:45;display:flex;align-items:center;gap:8px;background:#16212A;color:#fff;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.selo .ponto{width:8px;height:8px;border-radius:50%;background:#F2B705}
+@media(min-width:900px){.selo{bottom:20px;left:20px}}
+dialog.aviso{margin:auto;max-height:calc(100% - 32px);overflow:auto;border:0;border-radius:12px;padding:0;max-width:520px;width:calc(100% - 32px);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog.aviso::backdrop{background:rgba(10,20,28,.62)}
+.aviso .topo{background:#16212A;color:#fff;padding:22px 26px}
+.aviso .topo p{font-size:14px;color:#F2B705;font-weight:700;margin-bottom:4px}
+.aviso h2{font-size:28px;line-height:1.1;color:#fff}
+.aviso .corpo{padding:22px 26px 26px;display:grid;gap:12px;font-size:16px;line-height:1.55}
+.aviso ul{padding-left:20px;display:grid;gap:6px;color:#34414B}
+.aviso .btn{margin-top:8px;width:100%}
+</style>
+<div class="marca-agua" aria-hidden="true"></div>
+<button class="selo" type="button" id="abrir-aviso"><span class="ponto" aria-hidden="true"></span>Prévia gratuita, não é o site oficial</button>
+<dialog class="aviso" id="aviso" aria-labelledby="aviso-t">
+  <div class="topo"><p>Buscaon</p><h2 id="aviso-t">Isto é uma prévia gratuita</h2></div>
+  <div class="corpo">
+    <p>Preparámos esta demonstração para mostrar como o site da <b>Remodelações Exemplo</b> poderia ficar.</p>
+    <ul>
+      <li>Não é o site oficial da Remodelações Exemplo e não foi feito em nome dela.</li>
+      <li>Usámos só informação que a Remodelações Exemplo já publica (logótipo, contactos e serviços), para a prévia ser realista.</li>
+      <li>O formulário não envia nem guarda nenhum dado.</li>
+      <li>Se a Remodelações Exemplo não quiser esta prévia online, basta responder ao nosso e-mail e retiramo-la.</li>
+    </ul>
+    <button class="btn btn-ard" type="button" id="fechar-aviso">Ver a prévia</button>
+  </div>
+</dialog>
+
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--linha)}
+.top .w{display:flex;align-items:center;gap:24px;min-height:68px}
+.marca{font-weight:800;font-stretch:115%;font-size:20px;letter-spacing:-.3px;text-decoration:none;margin-right:auto;line-height:1.1}
+.marca span{display:block;font-weight:500;font-stretch:100%;font-size:13px;letter-spacing:0;color:var(--pedra)}
+.nav{display:none;gap:28px;font-size:15px}
+.nav a{text-decoration:none;color:var(--pedra);padding:10px 0}
+.nav a:hover{color:var(--ink)}
+.tel-top{display:none;font-weight:700;text-decoration:none;align-items:center;gap:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border-radius:6px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:0;transition:background-color .2s cubic-bezier(.2,.8,.2,1)}
+.btn-obra{background:var(--obra);color:var(--obra-ink)}
+.btn-obra:hover{background:#FFC71A}
+.btn-ard{background:var(--ardosia);color:#fff}
+.btn-ard:hover{background:var(--ardosia-2)}
+.top-cta{display:none}
+@media(min-width:600px){.top-cta{display:inline-flex}}
+@media(min-width:900px){.nav{display:flex}.tel-top{display:inline-flex}}
+</style>
+<header class="top">
+  <div class="w">
+    <a class="marca" href="#">Remodelações Exemplo<span>Viseu</span></a>
+    <nav class="nav" aria-label="Secções">
+      <a href="#servicos">Serviços</a>
+      <a href="#obra">Como trabalhamos</a>
+      <a href="#zonas">Zonas</a>
+    </nav>
+    <a class="tel-top" href="#contacto"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>9XX XXX XXX</a>
+    <a class="btn btn-ard top-cta" href="#orcamento">Pedir orçamento</a>
+  </div>
+</header>
+
+<style>
+.hero{display:grid;background:var(--ardosia)}
+.hero-foto{position:relative;min-height:300px}
+.hero-foto img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.hero-foto figcaption{position:absolute;left:16px;bottom:14px;background:rgba(28,34,38,.78);color:#E8ECEE;font-size:13px;padding:5px 10px;border-radius:4px}
+.hero-painel{color:#fff;padding:40px 24px 44px}
+.hero h1{font-weight:800;font-stretch:112%;font-size:clamp(34px,4.4vw,54px);line-height:1.05;letter-spacing:-.8px;max-width:15ch;text-wrap:balance}
+.hero .sub{color:var(--sobre);margin-top:16px;max-width:42ch;font-size:18px}
+@media(min-width:980px){
+  .hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:calc(100vh - 104px);max-height:880px}
+  .hero-foto img{aspect-ratio:auto;position:absolute;inset:0}
+  .hero-painel{padding:56px 56px 56px 52px;display:flex;flex-direction:column;justify-content:center}
+}
+</style>
+<style>
+.form{margin-top:28px;display:grid;gap:16px}
+.form fieldset{border:0;display:grid;gap:10px}
+.form legend,.form label{font-weight:600;font-size:15px;color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid rgba(220,229,240,.45);border-radius:999px;font-weight:500;cursor:pointer;color:#fff}
+.chips label:hover{border-color:#fff}
+.chips input:checked+label{background:var(--obra);border-color:var(--obra);color:var(--obra-ink);font-weight:700}
+.chips input:focus-visible+label{outline:3px solid var(--obra);outline-offset:3px}
+.campos{display:grid;gap:14px}
+.campo{display:grid;gap:6px}
+.campo input{font:inherit;font-size:16px;min-height:50px;padding:0 14px;border:1.5px solid transparent;border-radius:6px;background:#fff;color:var(--ink)}
+.campo input:focus{border-color:var(--obra);outline:none;box-shadow:0 0 0 3px rgba(242,183,5,.35)}
+.campo input[aria-invalid=true]{border-color:#FFB3A8}
+.erro{font-size:14px;color:#FFD1CA;min-height:0}
+.erro:empty{display:none}
+.form .btn{width:100%;min-height:54px;font-size:17px}
+.nota{font-size:14px;color:var(--sobre)}
+.ok{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:14px 16px;color:#fff}
+@media(min-width:600px){.campos{grid-template-columns:1fr 1fr}}
+</style>
+<section class="hero" aria-labelledby="titulo">
+  <figure class="hero-foto">
+    <img src="data:image/jpeg;base64,{{B64:sistema/imagens/cozinha-ilustrativa.jpg}}" alt="Cozinha remodelada numa casa de granito, com armários de carvalho e chão de tijoleira" width="1464" height="823">
+    <figcaption>Imagem ilustrativa</figcaption>
+  </figure>
+  <div class="hero-painel">
+    <h1 id="titulo">Remodelações em Viseu, da cozinha ao telhado.</h1>
+    <p class="sub">Obra, canalização e eletricidade com uma só equipa. Diga-nos o que precisa e entramos em contacto para marcar a visita.</p>
+    <form class="form" id="orcamento" novalidate>
+      <fieldset>
+        <legend>Que trabalho precisa?</legend>
+        <div class="chips" role="radiogroup">
+          <input type="radio" name="tipo" id="t1" value="Remodelação" checked><label for="t1">Remodelação</label>
+          <input type="radio" name="tipo" id="t2" value="Telhado"><label for="t2">Telhado</label>
+          <input type="radio" name="tipo" id="t3" value="Canalização"><label for="t3">Canalização</label>
+          <input type="radio" name="tipo" id="t4" value="Eletricidade"><label for="t4">Eletricidade</label>
+          <input type="radio" name="tipo" id="t5" value="Outro"><label for="t5">Outro</label>
+        </div>
+      </fieldset>
+      <div class="campos">
+        <div class="campo"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name"><span class="erro" id="nome-e"></span></div>
+        <div class="campo"><label for="tel">Telefone</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="erro" id="tel-e"></span></div>
+      </div>
+      <button class="btn btn-obra" type="submit">Pedir orçamento</button>
+      <p class="nota" id="estado">Prévia de demonstração: o formulário não envia dados.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.factos{border-bottom:1px solid var(--linha)}
+.factos ul{list-style:none;display:grid;gap:0}
+.factos li{display:flex;gap:14px;align-items:flex-start;padding:22px 0;border-top:1px solid var(--linha)}
+.factos li:first-child{border-top:0}
+.factos .icon{color:var(--ardosia);margin-top:2px}
+.factos b{display:block;font-weight:700}
+.factos span{color:var(--pedra);font-size:15px}
+.amostra{font-size:13px;color:var(--pedra);padding-bottom:16px}
+@media(min-width:900px){.factos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.factos li{border-top:0;border-left:1px solid var(--linha);padding:28px 28px}.factos li:first-child{border-left:0;padding-left:0}}
+</style>
+<section class="factos" aria-label="Resumo">
+  <div class="w">
+    <ul>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><div><b>4,8 no Google</b><span>104 avaliações de clientes</span></div></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Viseu e concelhos vizinhos</b><span>Mangualde, Nelas, Tondela, São Pedro do Sul e mais</span></div></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Segunda a sábado</b><span>Dias úteis das 9h às 18h, sábado de manhã</span></div></li>
+    </ul>
+    <p class="amostra">Números e horário de exemplo nesta demonstração.</p>
+  </div>
+</section>
+
+<style>
+.serv{padding:88px 0 80px}
+.serv .w{display:grid;gap:40px}
+h2{font-weight:800;font-stretch:110%;font-size:clamp(30px,3.4vw,42px);line-height:1.08;letter-spacing:-.6px;text-wrap:balance}
+.serv .intro p{color:var(--pedra);margin-top:14px;max-width:38ch}
+.serv .intro .btn{margin-top:24px}
+.lista{list-style:none;display:grid}
+.lista li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 16px;padding:20px 0;border-top:1px solid var(--linha)}
+.lista li:last-child{border-bottom:1px solid var(--linha)}
+.lista .icon{grid-row:span 2;width:28px;height:28px;color:var(--ardosia);margin-top:2px}
+.lista b{font-weight:700;font-size:19px}
+.lista span{color:var(--pedra)}
+@media(min-width:900px){.serv .w{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}.serv .intro{position:sticky;top:110px;align-self:start}}
+</style>
+<section class="serv" id="servicos">
+  <div class="w">
+    <div class="intro">
+      <h2>O que fazemos</h2>
+      <p>Trabalhos em moradias, apartamentos e lojas. Também tratamos de pequenas reparações.</p>
+      <a class="btn btn-ard" href="#orcamento">Pedir orçamento</a>
+    </div>
+    <ul class="lista">
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><b>Remodelações completas</b><span>Cozinhas, casas de banho e casas inteiras, com os acabamentos à sua escolha.</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12l10-8 10 8"/><path d="M5 10.5l7-5.5 7 5.5"/><path d="M6 12v8h12v-8"/></svg><b>Telhados e coberturas</b><span>Infiltrações, madeiras, telha nova e isolamento.</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><b>Canalização</b><span>Instalações novas, esquentadores, termoacumuladores e fugas.</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 14h6l-1 7 8-11h-6z"/></svg><b>Eletricidade</b><span>Quadros elétricos, pontos de luz e iluminação.</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v5H4z"/><path d="M16 6.5h3v5h-8v3"/><path d="M10 14.5h2v6h-2z"/></svg><b>Pintura</b><span>Interiores, fachadas e muros.</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 12h16M12 4v16"/></svg><b>Pladur e carpintaria</b><span>Tetos falsos, divisórias, portas e janelas.</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.obra{background:var(--granito);padding:84px 0}
+.obra ol{list-style:none;counter-reset:p;display:grid;gap:28px;margin-top:40px}
+.obra li{counter-increment:p;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 16px}
+.obra li::before{content:counter(p);grid-row:span 2;font-weight:800;font-stretch:112%;font-size:40px;line-height:1;color:var(--ardosia)}
+.obra b{font-weight:700;font-size:19px}
+.obra span{color:var(--pedra)}
+@media(min-width:900px){.obra ol{grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}.obra li{grid-template-columns:1fr}.obra li::before{grid-row:auto;margin-bottom:10px}}
+</style>
+<section class="obra" id="obra">
+  <div class="w">
+    <h2>Como trabalhamos</h2>
+    <ol>
+      <li><b>Pedido</b><span>Liga, manda mensagem ou preenche o formulário.</span></li>
+      <li><b>Visita ao local</b><span>Vemos a obra consigo e tiramos as medidas.</span></li>
+      <li><b>Orçamento</b><span>Recebe a proposta com o trabalho detalhado.</span></li>
+      <li><b>Obra</b><span>Executamos e entregamos a casa pronta a usar.</span></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.zonas{padding:84px 0}
+.zonas .w{display:grid;gap:28px}
+.zonas ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.zonas li{border:1.5px solid var(--linha);border-radius:999px;padding:8px 16px;font-weight:500}
+.zonas li.principal{background:var(--ardosia);border-color:var(--ardosia);color:#fff;font-weight:700}
+.zonas p{color:var(--pedra);max-width:46ch}
+@media(min-width:900px){.zonas .w{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:start}}
+</style>
+<section class="zonas" id="zonas">
+  <div class="w">
+    <div>
+      <h2>Onde trabalhamos</h2>
+      <p style="margin-top:14px">Com base em Viseu, deslocamo-nos aos concelhos vizinhos. Se a sua localidade não está na lista, pergunte.</p>
+    </div>
+    <ul>
+      <li class="principal">Viseu</li><li>Mangualde</li><li>Nelas</li><li>Tondela</li><li>São Pedro do Sul</li><li>Vouzela</li><li>Sátão</li><li>Castro Daire</li><li>Penalva do Castelo</li><li>Oliveira de Frades</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.fecho{background:var(--ardosia);color:#fff;padding:72px 0}
+.fecho .w{display:grid;gap:24px;align-items:center}
+.fecho p{color:var(--sobre);margin-top:10px}
+.fecho .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.btn-linha{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-linha:hover{background:rgba(255,255,255,.1)}
+@media(min-width:900px){.fecho .w{grid-template-columns:minmax(0,1fr) auto;gap:48px}}
+</style>
+<section class="fecho" id="contacto">
+  <div class="w">
+    <div>
+      <h2>Tem uma obra em mente?</h2>
+      <p>Ligue ou mande mensagem para o 9XX XXX XXX.</p>
+    </div>
+    <div class="acoes">
+      <a class="btn btn-obra" href="#orcamento">Pedir orçamento</a>
+      <a class="btn btn-linha" href="#contacto">Ligar</a>
+      <a class="btn btn-linha" href="#contacto">WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.rod{background:var(--ink);color:#B9C0C4;padding:40px 0 112px;font-size:15px}
+.rod .w{display:grid;gap:6px}
+.rod strong{color:#fff;font-weight:700;font-stretch:110%;font-size:18px}
+.rod small{font-size:13px;color:#8E979C;margin-top:10px}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha)}
+.barra .btn{min-height:50px}
+@media(min-width:900px){.barra{display:none}.rod{padding-bottom:40px}}
+</style>
+<footer class="rod">
+  <div class="w">
+    <strong>Remodelações Exemplo</strong>
+    <span>Viseu, telefone e WhatsApp 9XX XXX XXX</span>
+    <span>Segunda a sexta das 9h às 18h, sábado das 9h às 12h (horário de exemplo)</span>
+    <small>Prévia de demonstração preparada pela Buscaon. Dados de exemplo.</small>
+  </div>
+</footer>
+<nav class="barra" aria-label="Contacto rápido">
+  <a class="btn btn-ard" href="#contacto">Ligar</a>
+  <a class="btn btn-obra" href="#contacto">WhatsApp</a>
+</nav>
+
+<script>
+{
+  const d=document.getElementById('aviso');
+  const abrir=()=>{try{d.showModal()}catch(e){d.setAttribute('open','')}};
+  document.getElementById('fechar-aviso').addEventListener('click',()=>{d.close();try{sessionStorage.setItem('aviso-visto','1')}catch(e){}});
+  document.getElementById('abrir-aviso').addEventListener('click',abrir);
+  let visto=false;try{visto=sessionStorage.getItem('aviso-visto')==='1'}catch(e){}
+  if(!visto&&!location.search.includes('captura'))abrir();
+}
+{
+  const f=document.getElementById('orcamento');
+  const campos=[['nome','Escreva o seu nome.',v=>v.trim().length>1],['tel','Escreva um telefone com 9 dígitos.',v=>/^\s*(\+?351)?\s*9\d{2}\s?\d{3}\s?\d{3}\s*$|^\s*2\d{8}\s*$/.test(v)]];
+  const marcar=(id,msg)=>{const i=document.getElementById(id);i.setAttribute('aria-invalid',msg?'true':'false');i.setAttribute('aria-describedby',id+'-e');document.getElementById(id+'-e').textContent=msg||''};
+  campos.forEach(([id])=>document.getElementById(id).addEventListener('input',()=>marcar(id,'')));
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    let primeiro=null;
+    campos.forEach(([id,msg,ok])=>{const v=document.getElementById(id).value;if(ok(v)){marcar(id,'')}else{marcar(id,msg);primeiro=primeiro||id}});
+    if(primeiro){document.getElementById(primeiro).focus();return}
+    const est=document.getElementById('estado');
+    est.className='ok';
+    est.textContent='Isto é uma demonstração: num site real, este pedido chegava ao seu e-mail.';
+  });
+}
+</script>
+</body>
+</html>

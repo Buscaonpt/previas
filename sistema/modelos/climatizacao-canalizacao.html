@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Visaq, Viseu (prévia de demonstração)</title>
+<meta name="claude:search" content="Prévia de demonstração de um novo site para uma empresa de climatização, canalização e aquecimento a biomassa em Viseu. Abre com um campo azul da marca, a linha de assistência 24 horas com botões de chamada e um pedido de orçamento; segue com as três áreas de serviço com fotografias, factos da empresa e contactos. Azul e vermelho da marca sobre branco.">
+<style>
+@font-face{font-family:Barlow;src:url(data:font/woff2;base64,{{B64:sistema/fontes/barlow-400.woff2}}) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Barlow;src:url(data:font/woff2;base64,{{B64:sistema/fontes/barlow-600.woff2}}) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Barlow;src:url(data:font/woff2;base64,{{B64:sistema/fontes/barlow-700.woff2}}) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Barlow SC";src:url(data:font/woff2;base64,{{B64:sistema/fontes/barlow-sc-800.woff2}}) format("woff2");font-weight:800;font-display:swap}
+:root{--azul:#1D5F8E;--azul-esc:#123E5C;--gelo:#EDF3F7;--chama:#C8222E;--chama-h:#AE1B26;--ink:#16212A;--cinza:#55626C;--linha:#D7E0E6}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{font-family:Barlow,"Helvetica Neue",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--azul);color:#fff}
+:focus-visible{outline:3px solid var(--chama);outline-offset:3px;border-radius:2px}
+.w{max-width:1200px;margin-inline:auto;padding-inline:24px}
+.icon{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+h1,h2{font-family:"Barlow SC",Barlow,sans-serif;font-weight:800;letter-spacing:-.3px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:6px;font:inherit;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;border:0;transition:background-color .2s cubic-bezier(.2,.8,.2,1)}
+.btn-chama{background:var(--chama);color:#fff}
+.btn-chama:hover{background:var(--chama-h)}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-azul:hover{background:var(--azul-esc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--ink);color:#C6D0D6;font-size:13px;line-height:1.45;padding:8px 24px;text-align:center}
+.demo strong{color:#fff;font-weight:600}
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linha)}
+.top .w{display:flex;align-items:center;gap:24px;min-height:72px}
+.logo{margin-right:auto;display:block}
+.logo img{height:46px;width:auto}
+.nav{display:none;gap:28px;font-size:16px;font-weight:600}
+.nav a{text-decoration:none;color:var(--cinza);padding:10px 0}
+.nav a:hover{color:var(--ink)}
+.top .btn{min-height:46px;font-size:16px;padding:0 16px}
+.top .btn .x{display:none}
+@media(min-width:560px){.top .btn .x{display:inline}}
+@media(min-width:960px){.nav{display:flex}}
+</style>
+<p class="demo"><strong>Prévia gratuita</strong> preparada pela Buscaon para mostrar como o site da Visaq pode ficar. Não é o site oficial.</p>
+<style>
+.marca-agua{position:fixed;inset:0;z-index:40;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='20' y='140' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%2316212A' fill-opacity='0.055'%3EPR%C3%89VIA GRATUITA%3C/text%3E%3C/svg%3E")}
+.selo{position:fixed;left:12px;bottom:84px;z-index:45;display:flex;align-items:center;gap:8px;background:#16212A;color:#fff;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.selo .ponto{width:8px;height:8px;border-radius:50%;background:#F2B705}
+@media(min-width:900px){.selo{bottom:20px;left:20px}}
+dialog.aviso{margin:auto;max-height:calc(100% - 32px);overflow:auto;border:0;border-radius:12px;padding:0;max-width:520px;width:calc(100% - 32px);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog.aviso::backdrop{background:rgba(10,20,28,.62)}
+.aviso .topo{background:#16212A;color:#fff;padding:22px 26px}
+.aviso .topo p{font-size:14px;color:#F2B705;font-weight:700;margin-bottom:4px}
+.aviso h2{font-size:28px;line-height:1.1;color:#fff}
+.aviso .corpo{padding:22px 26px 26px;display:grid;gap:12px;font-size:16px;line-height:1.55}
+.aviso ul{padding-left:20px;display:grid;gap:6px;color:#34414B}
+.aviso .btn{margin-top:8px;width:100%}
+</style>
+<div class="marca-agua" aria-hidden="true"></div>
+<button class="selo" type="button" id="abrir-aviso"><span class="ponto" aria-hidden="true"></span>Prévia gratuita, não é o site oficial</button>
+<dialog class="aviso" id="aviso" aria-labelledby="aviso-t">
+  <div class="topo"><p>Buscaon</p><h2 id="aviso-t">Isto é uma prévia gratuita</h2></div>
+  <div class="corpo">
+    <p>Preparámos esta demonstração para mostrar como o site da <b>Visaq</b> poderia ficar.</p>
+    <ul>
+      <li>Não é o site oficial da Visaq e não foi feito em nome dela.</li>
+      <li>Usámos só informação que a Visaq já publica (logótipo, contactos e serviços), para a prévia ser realista.</li>
+      <li>O formulário não envia nem guarda nenhum dado.</li>
+      <li>Se a Visaq não quiser esta prévia online, basta responder ao nosso e-mail e retiramo-la.</li>
+    </ul>
+    <button class="btn btn-azul" type="button" id="fechar-aviso">Ver a prévia</button>
+  </div>
+</dialog>
+
+<header class="top">
+  <div class="w">
+    <a class="logo" href="#"><img src="data:image/png;base64,{{B64:visaq/img/logo.png}}" alt="Visaq, Canalizações e Climatizações, Unip. Lda" width="186" height="65"></a>
+    <nav class="nav" aria-label="Secções">
+      <a href="#servicos">Serviços</a>
+      <a href="#empresa">Empresa</a>
+      <a href="#contactos">Contactos</a>
+    </nav>
+    <a class="btn btn-chama" href="tel:+351961855219"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Ligar<span class="x"> 24h</span></span></a>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--azul);color:#fff;padding:52px 0 0;overflow:hidden}
+.hero .w{display:grid;gap:36px}
+.hero h1{font-size:clamp(38px,5.6vw,66px);line-height:1.02;max-width:14ch}
+.hero .sub{color:#D3E3EE;margin-top:18px;max-width:40ch;font-size:19px}
+.linha24{background:#fff;color:var(--ink);border-radius:10px 10px 0 0;padding:28px 24px 30px;box-shadow:0 -1px 0 rgba(255,255,255,.2)}
+.linha24 h2{font-size:26px;line-height:1.1;display:flex;align-items:center;gap:10px}
+.linha24 h2 .ponto{width:12px;height:12px;border-radius:50%;background:var(--chama);flex:none}
+.linha24 p{color:var(--cinza);margin-top:6px;font-size:16px}
+.tels{display:grid;gap:10px;margin-top:20px}
+.tel{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;padding:0 18px;border:1.5px solid var(--linha);border-radius:8px;text-decoration:none;font-weight:700;font-size:22px;letter-spacing:.3px;font-variant-numeric:tabular-nums}
+.tel:hover{border-color:var(--chama);color:var(--chama)}
+.tel small{font-size:14px;font-weight:600;color:var(--cinza);letter-spacing:0}
+.tel .icon{color:var(--chama)}
+.ou{display:flex;align-items:center;gap:12px;color:var(--cinza);font-size:15px;margin:22px 0 14px}
+.ou::before,.ou::after{content:"";flex:1;height:1px;background:var(--linha)}
+.linha24 .btn{width:100%}
+@media(min-width:980px){
+  .hero{padding:72px 0 0}
+  .hero .w{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:end}
+  .hero-txt{padding-bottom:72px}
+  .linha24{padding:32px 32px 36px}
+}
+</style>
+<section class="hero" aria-labelledby="titulo">
+  <div class="w">
+    <div class="hero-txt">
+      <h1 id="titulo">Climatização, canalização e aquecimento em Viseu.</h1>
+      <p class="sub">Montagem e assistência técnica de ar condicionado, canalizações e equipamentos a lenha e pellets. Desde 2000.</p>
+    </div>
+    <div class="linha24">
+      <h2><span class="ponto" aria-hidden="true"></span>Assistência 24 horas</h2>
+      <p>Avaria ou fuga? Ligue a qualquer hora.</p>
+      <div class="tels">
+        <a class="tel" href="tel:+351961855219"><span>961 855 219</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+        <a class="tel" href="tel:+351966670174"><span>966 670 174</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></a>
+      </div>
+      <p class="ou">ou</p>
+      <a class="btn btn-azul" href="#orcamento">Pedir orçamento para uma instalação</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.factos{background:var(--gelo);border-bottom:1px solid var(--linha)}
+.factos ul{list-style:none;display:grid}
+.factos li{display:flex;align-items:baseline;gap:14px;padding:20px 0;border-top:1px solid var(--linha)}
+.factos li:first-child{border-top:0}
+.factos b{font-family:"Barlow SC",Barlow,sans-serif;font-weight:800;font-size:34px;line-height:1;color:var(--azul);min-width:3.4ch;white-space:nowrap}
+.factos span{color:var(--ink);font-weight:600}
+@media(min-width:900px){.factos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.factos li{border-top:0;border-left:1px solid var(--linha);padding:30px 32px}.factos li:first-child{border-left:0;padding-left:0}}
+</style>
+<section class="factos" id="empresa" aria-label="A empresa">
+  <div class="w">
+    <ul>
+      <li><b>2000</b><span>Ano em que a Visaq começou</span></li>
+      <li><b>+1000</b><span>Clientes domésticos</span></li>
+      <li><b>24 h</b><span>Assistência técnica todos os dias</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.serv{padding:88px 0 84px}
+.serv h2{font-size:clamp(32px,3.8vw,46px);line-height:1.05}
+.serv .intro{color:var(--cinza);margin-top:12px;max-width:52ch}
+.areas{list-style:none;display:grid;gap:44px;margin-top:44px}
+.areas img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:var(--gelo)}
+.areas h3{font-family:"Barlow SC",Barlow,sans-serif;font-weight:800;font-size:26px;margin-top:18px;display:flex;align-items:center;gap:10px}
+.areas h3 .icon{width:26px;height:26px}
+.frio{color:var(--azul)}
+.calor{color:var(--chama)}
+.areas p{color:var(--cinza);margin-top:6px}
+@media(min-width:900px){.areas{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}}
+</style>
+<section class="serv" id="servicos">
+  <div class="w">
+    <h2>Do frio ao calor, numa só empresa</h2>
+    <p class="intro">Instalamos e fazemos a assistência técnica dos equipamentos. Representamos várias marcas e ajudamos a escolher a solução certa para a sua casa.</p>
+    <ul class="areas">
+      <li>
+        <img src="data:image/jpeg;base64,{{B64:visaq/img/climatizacao.jpg}}" alt="Ar condicionado de parede a ser ligado com o comando" width="453" height="326" loading="lazy">
+        <h3 class="frio"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7l14 10M19 7L5 17M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>Climatização</h3>
+        <p>Montagem e assistência técnica de ar condicionado.</p>
+      </li>
+      <li>
+        <img src="data:image/jpeg;base64,{{B64:visaq/img/canalizacao.jpg}}" alt="Técnico a apertar uma ligação de canalização com uma chave" width="454" height="326" loading="lazy">
+        <h3 class="frio"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Canalização</h3>
+        <p>Instalações, reparações e avarias, com assistência 24 horas.</p>
+      </li>
+      <li>
+        <img src="data:image/jpeg;base64,{{B64:visaq/img/biomassa.jpg}}" alt="Pellets de madeira em frente a um recuperador aceso" width="455" height="330" loading="lazy">
+        <h3 class="calor"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3.9 0-6-2.6-6-5.6 0-3.6 3-5.4 3.5-9.4 2 1.4 3 3 3 5 1-.6 1.6-1.8 1.7-3.2C16.4 9.6 18 12.3 18 15.4 18 18.4 15.9 21 12 21z"/></svg>Biomassa</h3>
+        <p>Equipamentos a lenha e a pellets, montagem e manutenção.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.orc{background:var(--azul-esc);color:#fff;padding:84px 0}
+.orc .w{display:grid;gap:36px}
+.orc h2{font-size:clamp(32px,3.8vw,46px);line-height:1.05}
+.orc .intro{color:#C3D6E3;margin-top:12px;max-width:40ch}
+.vantagem{margin-top:24px;display:flex;gap:12px;align-items:flex-start;color:#E4EEF4;max-width:40ch;font-size:16px}
+.vantagem .icon{color:#8FC1E3;margin-top:2px}
+form{display:grid;gap:16px}
+fieldset{border:0}
+legend,label{font-weight:600;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border:1.5px solid rgba(195,214,227,.5);border-radius:999px;font-weight:600;cursor:pointer}
+.chips label:hover{border-color:#fff}
+.chips input:checked+label{background:#fff;border-color:#fff;color:var(--azul-esc)}
+.chips input:focus-visible+label{outline:3px solid var(--chama);outline-offset:3px}
+.campos{display:grid;gap:14px}
+.campo{display:grid;gap:6px}
+.campo input,.campo textarea{font:inherit;font-size:16px;min-height:52px;padding:12px 14px;border:1.5px solid transparent;border-radius:6px;background:#fff;color:var(--ink)}
+.campo textarea{min-height:96px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:#8FC1E3;box-shadow:0 0 0 3px rgba(143,193,227,.45)}
+.campo [aria-invalid=true]{border-color:#FF9AA2}
+.erro{font-size:14px;color:#FFC9CD}
+.erro:empty{display:none}
+form .btn{width:100%;min-height:56px}
+.nota{font-size:14px;color:#C3D6E3}
+.ok{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:14px 16px;color:#fff;font-size:16px}
+@media(min-width:620px){.campos{grid-template-columns:1fr 1fr}.campo.larga{grid-column:1/-1}}
+@media(min-width:980px){.orc .w{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}}
+</style>
+<section class="orc" id="orcamento">
+  <div class="w">
+    <div>
+      <h2>Pedir orçamento</h2>
+      <p class="intro">Para uma instalação nova ou para substituir um equipamento. Diga-nos o que precisa e entramos em contacto.</p>
+      <p class="vantagem"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>Num site real, cada pedido chega diretamente ao e-mail da Visaq, com o nome, o telefone e o tipo de trabalho.</p>
+    </div>
+    <form id="f" novalidate>
+      <fieldset>
+        <legend>Que serviço procura?</legend>
+        <div class="chips">
+          <input type="radio" name="tipo" id="s1" checked><label for="s1">Ar condicionado</label>
+          <input type="radio" name="tipo" id="s2"><label for="s2">Canalização</label>
+          <input type="radio" name="tipo" id="s3"><label for="s3">Lenha ou pellets</label>
+          <input type="radio" name="tipo" id="s4"><label for="s4">Outro</label>
+        </div>
+      </fieldset>
+      <div class="campos">
+        <div class="campo"><label for="nome">Nome</label><input id="nome" autocomplete="name"><span class="erro" id="nome-e"></span></div>
+        <div class="campo"><label for="tel">Telefone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="erro" id="tel-e"></span></div>
+        <div class="campo larga"><label for="msg">O que precisa? <span style="font-weight:400;color:#C3D6E3">(opcional)</span></label><textarea id="msg" placeholder="Ex.: instalar ar condicionado num quarto em Viseu"></textarea></div>
+      </div>
+      <button class="btn btn-chama" type="submit">Enviar pedido</button>
+      <p class="nota" id="estado">Prévia de demonstração: este formulário ainda não envia dados.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.rod{background:var(--ink);color:#B8C3CA;padding:56px 0 120px;font-size:16px}
+.rod .w{display:grid;gap:32px}
+.rod h2{font-size:22px;color:#fff;margin-bottom:10px}
+.rod ul{list-style:none;display:grid;gap:6px}
+.rod a{color:#fff;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:3px}
+.rod small{display:block;font-size:13px;color:#86939B;grid-column:1/-1}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha)}
+.barra .btn{min-height:52px;font-size:16px;padding:0 10px}
+@media(min-width:900px){.rod .w{grid-template-columns:repeat(3,minmax(0,1fr))}.barra{display:none}.rod{padding-bottom:48px}}
+</style>
+<footer class="rod" id="contactos">
+  <div class="w">
+    <div><h2>Contactos</h2><ul><li><a href="tel:+351232922312">232 922 312</a></li><li><a href="mailto:geral@visaq-web.com">geral@visaq-web.com</a></li></ul></div>
+    <div><h2>Assistência 24 horas</h2><ul><li><a href="tel:+351961855219">961 855 219</a></li><li><a href="tel:+351966670174">966 670 174</a></li></ul></div>
+    <div><h2>Morada</h2><ul><li>Bairro dos Corvos, 6, 1.º, Cavernães</li><li>3505-111 Viseu</li><li><a href="https://www.facebook.com/pages/Visaq-assist%C3%AAncia24h/483236261782173">Facebook</a></li></ul></div>
+    <small>Prévia de demonstração preparada pela Buscaon com a informação pública da Visaq. Não é o site oficial.</small>
+  </div>
+</footer>
+<nav class="barra" aria-label="Contacto rápido">
+  <a class="btn btn-chama" href="tel:+351961855219">Ligar 24h</a>
+  <a class="btn btn-azul" href="#orcamento">Pedir orçamento</a>
+</nav>
+
+<script>
+{
+  const d=document.getElementById('aviso');
+  const abrir=()=>{try{d.showModal()}catch(e){d.setAttribute('open','')}};
+  document.getElementById('fechar-aviso').addEventListener('click',()=>{d.close();try{sessionStorage.setItem('aviso-visto','1')}catch(e){}});
+  document.getElementById('abrir-aviso').addEventListener('click',abrir);
+  let visto=false;try{visto=sessionStorage.getItem('aviso-visto')==='1'}catch(e){}
+  if(!visto&&!location.search.includes('captura'))abrir();
+}
+{
+  const f=document.getElementById('f');
+  const regras=[['nome','Escreva o seu nome.',v=>v.trim().length>1],['tel','Escreva um telefone com 9 dígitos.',v=>/^\s*(\+?351)?\s*[29]\d{2}\s?\d{3}\s?\d{3}\s*$/.test(v)]];
+  const marcar=(id,msg)=>{const i=document.getElementById(id);i.setAttribute('aria-invalid',msg?'true':'false');i.setAttribute('aria-describedby',id+'-e');document.getElementById(id+'-e').textContent=msg||''};
+  regras.forEach(([id])=>document.getElementById(id).addEventListener('input',()=>marcar(id,'')));
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    let primeiro=null;
+    regras.forEach(([id,msg,ok])=>{if(ok(document.getElementById(id).value)){marcar(id,'')}else{marcar(id,msg);primeiro=primeiro||id}});
+    if(primeiro){document.getElementById(primeiro).focus();return}
+    const est=document.getElementById('estado');
+    est.className='ok';
+    est.textContent='Isto é uma demonstração: num site real, este pedido chegava agora ao e-mail da Visaq.';
+  });
+}
+</script>
+</body>
+</html>
