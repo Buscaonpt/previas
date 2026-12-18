@@ -100,6 +100,7 @@ Se alguém respondeu a pedir para não ser contactado, Estado = "Não contactar"
 - Usa os textos de `sistema/EMAILS.md`: Versão A para Sem site e Só redes; Versão B para Site fraco.
 - **Assunto em rotação** A → B → C → A, pela ordem dos rascunhos (vê na coluna X o último usado). Na Versão B salta o assunto C ("A [Nome] tem site?").
 - Destinatário: o e-mail público do negócio. As imagens da prévia vão como anexos inline (cid:att0 telemóvel, cid:att1 computador), mais o botão com o link.
+- **Verifica o rascunho depois de o criar:** abre-o com get_draft (FULL_CONTENT) e confirma que o HTML tem o link da prévia (pelo menos 3 vezes), que o texto simples também o tem e que as duas imagens estão lá. Se faltar alguma coisa, apaga esse rascunho e cria-o de novo. Nunca deixes um rascunho sem link.
 - Escreve o link do rascunho em Q, o assunto usado em X (com a letra, por exemplo "B: Fiz o novo site da [Nome]") e o Estado "Rascunho pronto".
 
 ## 6. Acompanhamento no Gmail (todos os dias)

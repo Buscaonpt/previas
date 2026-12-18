@@ -78,4 +78,6 @@ P.S. Se não fizer sentido para vocês, é só responder e não insisto.
 - Nunca mencionar páginas extra, preços de páginas, "ótimas avaliações", perfil Google ou "rápido e seguro".
 - Nunca prometer posições no Google.
 - Envia sempre corpo em texto simples (`body`) e em HTML (`htmlBody`). No HTML: letra Arial 15px, largura máxima 600px, imagem do telemóvel a 260px com cantos arredondados, botão com a cor principal da prévia, caixa do preço com fundo claro, borda fina e título a 18px em negrito.
+- **O link da prévia aparece sempre em 4 sítios:** no botão "Ver a prévia no telemóvel", numa linha de texto visível por baixo do botão ("Ou abra este endereço: ..."), nas duas imagens (clicáveis) e no texto simples (`body`, linha "Ver a prévia: <link>").
+- O modelo HTML completo está em `sistema/modelos/email-visaq.html`. Copia-o e troca só o texto, o link e a cor do botão.
 - Usa o rascunho da Visaq (assunto "Visaq: mais pedidos de orçamento") como exemplo de referência do HTML.
