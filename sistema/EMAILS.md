@@ -17,7 +17,9 @@ Estive a pesquisar [serviço] em [localidade] e encontrei a [Nome] no Google, ma
 
 Pode ser uma de duas coisas: ou ainda não têm site, ou têm, mas ele não está bem posicionado e quem procura os vossos serviços não chega lá. Em qualquer dos casos, há pedidos de orçamento a ir para a concorrência.
 
-**Preparei uma prévia gratuita** de como o vosso site poderia ficar, com a vossa informação:
+**Preparei uma prévia gratuita** de como o vosso site poderia ficar, com a vossa informação.
+
+**Clique no link para ver a prévia:** [link completo, escrito por extenso e clicável]
 
 [imagem telemóvel cid:att0] [botão "Ver a prévia no telemóvel" com o link] [imagem computador cid:att1]
 
@@ -47,7 +49,9 @@ Bom dia,
 
 Estive a ver o site da [Nome] e reparei que [1 ou 2 problemas concretos encontrados na auditoria, ditos com cuidado, ex.: "no telemóvel os números não se podem tocar para ligar, e o site ainda tem o aspeto e o rodapé de 2015"]. Hoje a maioria das pessoas procura [serviço] pelo telemóvel, e um site assim faz perder chamadas e pedidos de orçamento.
 
-**Preparei uma prévia gratuita** de como o vosso site poderia ficar, com o vosso logótipo, cores e informação:
+**Preparei uma prévia gratuita** de como o vosso site poderia ficar, com o vosso logótipo, cores e informação.
+
+**Clique no link para ver a prévia:** [link completo, escrito por extenso e clicável]
 
 [imagem telemóvel cid:att0] [botão "Ver a prévia no telemóvel" com o link] [imagem computador cid:att1]
 
@@ -78,7 +82,7 @@ P.S. Se não fizer sentido para vocês, é só responder e não insisto.
 - Nunca mencionar páginas extra, preços de páginas, "ótimas avaliações", perfil Google ou "rápido e seguro".
 - Nunca prometer posições no Google.
 - Envia sempre corpo em texto simples (`body`) e em HTML (`htmlBody`). No HTML: letra Arial 15px, largura máxima 600px, imagem do telemóvel a 260px com cantos arredondados, botão com a cor principal da prévia, caixa do preço com fundo claro, borda fina e título a 18px em negrito.
-- **O link da prévia aparece sempre em 4 sítios:** no botão "Ver a prévia no telemóvel", numa linha de texto visível por baixo do botão ("Ou abra este endereço: ..."), nas duas imagens (clicáveis) e no texto simples (`body`, linha "Ver a prévia: <link>").
+- **O link da prévia aparece sempre em 4 sítios:** no botão "Ver a prévia no telemóvel", na frase "Clique no link para ver a prévia: <link completo>" logo a seguir à apresentação da prévia, nas duas imagens (clicáveis) e no texto simples (`body`, linha "Clique no link para ver a prévia: <link>").
 - **O botão é sempre uma tabela** (`<td bgcolor="#cor" style="background-color:#cor">` com o link dentro). Nunca pôr a cor de fundo só no `<a>`: o Gmail apaga-a e o botão fica branco sobre branco, invisível.
 - O modelo HTML completo está em `sistema/modelos/email-visaq.html`. Copia-o e troca só o texto, o link e a cor do botão.
 - Usa o rascunho da Visaq (assunto "Visaq: mais pedidos de orçamento") como exemplo de referência do HTML.
