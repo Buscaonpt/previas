@@ -4,13 +4,13 @@ Este documento é a fonte das regras. A tarefa diária lê-o no início de cada 
 
 ## Ficheiros e contas
 
-- Folha de leads (Google Sheets): `1XY0XV4B4a62j0KwQXdqP4_J5utT_sidJBtHMib8qplU`, separador `Untitled`. Localidade da folha: pt_BR, por isso as fórmulas usam `;` como separador.
+- Folha de leads (Google Sheets): `1XY0XV4B4a62j0KwQXdqP4_J5utT_sidJBtHMib8qplU`, separadores `Leads` (leads trabalhados), `Stock` (resultados por trabalhar) e `Pesquisas` (lista de pesquisas e onde vai cada uma). Localidade da folha: pt_BR, por isso as fórmulas usam `;` como separador.
 - Pasta do Drive com exportações do Outscraper: `1ZC1EEUdaOjjhh5teteOH_DWEwQE4cPU2`.
 - Repositório das prévias: `Buscaonpt/previas` (GitHub Pages em `https://buscaonpt.github.io/previas/`). Cada prévia fica em `/<slug>/index.html` e as imagens em `/<slug>/img/`.
 - Modelos de prévia: `sistema/modelos/`. Letras: `sistema/fontes/`. Ferramentas: `sistema/ferramentas/`. Textos dos e-mails: `sistema/EMAILS.md`.
 - Gmail: conta da Buscaon. Só se criam **rascunhos**. Nunca se envia nada.
 
-## Colunas da folha (A a X)
+## Colunas do separador Leads (A a X)
 
 A Data entrada · B Nome · C Categoria · D Localidade · E Morada · F Telefone · G Email · H Tipo de entidade · I Nota Google · J N reviews · K Link Google Maps · L Facebook ou Instagram · M Situacao do site · N Como foi verificado · O Pontuacao · P Link da previa · Q Rascunho Gmail · R Estado · S Data contacto · T Proximo follow-up · U Notas · V Origem · W Status follow-up · X Assunto do e-mail
 
@@ -22,23 +22,26 @@ A Data entrada · B Nome · C Categoria · D Localidade · E Morada · F Telefon
 
 ## Nicho e zonas
 
-Nichos: remodelações e obras, canalização, eletricidade, ar condicionado e climatização, pladur, pintura, desentupimentos, caixilharia.
+Nichos: remodelações e obras, canalização, eletricidade, ar condicionado e climatização, pladur, pintura, desentupimentos, caixilharia. Zonas: Viseu e concelhos vizinhos. A ordem de trabalho é a do separador `Pesquisas` (de cima para baixo).
 
-Zonas, em rotação por dia da semana:
-- Segunda: Viseu (cidade e freguesias)
-- Terça: Mangualde e Nelas
-- Quarta: Tondela e Santa Comba Dão
-- Quinta: São Pedro do Sul, Vouzela e Oliveira de Frades
-- Sexta: Castro Daire, Sátão e Penalva do Castelo
-- Sábado: Carregal do Sal e Viseu (freguesias rurais)
-- Domingo: Viseu (cidade), segunda passagem por nichos menos pesquisados
+## 1. Recolher leads (objetivo: 10 leads novos trabalhados por dia)
 
-## 1. Recolher leads (objetivo: 10 novos por dia)
+### Separador Stock (A a P)
 
-1. Lê a folha toda para saberes que negócios já existem (compara por nome e por telefone).
-2. Vê se há ficheiros novos na pasta do Outscraper que ainda não aparecem na coluna V como "Outscraper: <nome do ficheiro>". Se houver, usa esses negócios primeiro.
-3. Completa com pesquisa na web: diretórios portugueses (codigopostal.ciberforma.pt por CAE, empresite, iberinform, pai.pt, Habitissimo, Zaask, Fixando), páginas de Facebook e pesquisas como "canalizador Tondela".
-4. Prefere negócios ativos com telefone. Ignora empresas inativas, cadeias e franchisings.
+A Data entrada · B Pesquisa · C Nome · D Categoria · E Localidade · F Morada · G Telefone · H Site · I Email · J Facebook ou Instagram · K Nota Google · L N reviews · M Link Google Maps · N Prioridade · O Tratado · P Origem
+
+- **Prioridade (N)**, calculada ao importar, de 0 a 100: sem site 40, só redes 30, com site 10; mais as reviews (50+ 25, 20 a 49 18, 10 a 19 12, 5 a 9 6); mais a nota (4,5+ 15, 4,0 a 4,4 8); mais e-mail encontrado 10; mais telemóvel 10.
+- **Tratado (O):** "Não" ao importar; "Sim: lead" quando passa para Leads; "Sim: descartado" quando é eliminado (site bom, fechado, cadeia, duplicado, sem telefone).
+- Nunca importes um negócio que já esteja em Stock ou Leads (compara nome e telefone).
+
+### Passos de cada dia
+
+1. **Importar exportações manuais:** se houver ficheiros na pasta do Outscraper que ainda não aparecem na coluna P do Stock como "Outscraper: <ficheiro>", importa-os para o Stock.
+2. **Manter o stock:** conta as linhas do Stock com Tratado = "Não".
+   - Se forem **menos de 20** e a chave da API do Outscraper estiver nas instruções da tarefa, pede **100 resultados** da primeira pesquisa do separador `Pesquisas` com Esgotada = "Não", a começar no "Próximo início (skip)". Importa-os para o Stock, soma 100 ao skip, atualiza "Resultados obtidos" e "Última vez". Se vierem menos de 100, marca Esgotada = "Sim".
+   - Faz **no máximo um pedido de 100 por dia**, para poupar créditos.
+   - Se não houver chave, ou o pedido falhar, completa com pesquisa na web (diretórios portugueses como codigopostal.ciberforma.pt por CAE, empresite, iberinform, pai.pt, Habitissimo, Zaask, Fixando, e páginas de Facebook) e avisa no resumo.
+3. **Trabalhar por prioridade:** pega nas linhas do Stock com Tratado = "Não", **por ordem de Prioridade decrescente**, e trata uma a uma (passos 2 a 5 abaixo) até teres 10 leads novos no separador Leads ou acabar o stock.
 
 ## 2. Verificar e pontuar
 
