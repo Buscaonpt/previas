@@ -4,44 +4,144 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Revestlar, Reabilitação e Renovação de Edifícios, Unip. Lda, Viseu (prévia gratuita)</title>
+<title>Revestlar, Viseu (prévia gratuita)</title>
 <style>
-@font-face{font-family:Archivo;src:url(data:font/woff2;base64,{{B64:sistema/fontes/archivo.woff2}}) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-:root{--granito:#EEF6F7;--ink:#14262B;--pedra:#52656B;--linha:#D2E2E5;--ardosia:#0E6577;--ardosia-2:#127A8F;--obra:#F3A93B;--obra-ink:#2B1800;--sobre:#CDE9EE}
-*{box-sizing:border-box;min-width:0;margin:0;padding:0}
-html{scroll-padding-top:84px;scroll-behavior:smooth}
-body{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:#fff;overflow-x:clip}
+@font-face{font-family:Manrope;src:url(data:font/woff2;base64,{{B64:sistema/fontes/manrope.woff2}}) format("woff2");font-weight:200 800;font-display:swap}
+:root{--petroleo:#0E6577;--petroleo-esc:#08414D;--agua:#E6F3F5;--linha:#D3E3E6;--texto:#122429;--cinza:#53666C;--laranja:#F0A23B;--laranja-ink:#2A1700}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--texto);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-img{display:block;max-width:100%}
-::selection{background:var(--obra);color:var(--obra-ink)}
-:focus-visible{outline:3px solid var(--obra);outline-offset:3px;border-radius:2px}
-.w{max-width:1200px;margin-inline:auto;padding-inline:24px}
-.icon{width:24px;height:24px;flex:none;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.marca.logo img{display:block}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+.w{max-width:1200px;margin-inline:auto;padding-inline:20px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font:inherit;font-weight:800;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:background-color .2s}
+.btn-laranja{background:var(--laranja);color:var(--laranja-ink)}.btn-laranja:hover{background:#F6B458}
+.btn-petroleo{background:var(--petroleo);color:#fff}.btn-petroleo:hover{background:#127C91}
+.btn-vidro{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.5)}.btn-vidro:hover{background:rgba(255,255,255,.24)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.topo-site{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linha)}
+.topo-site .w{display:flex;align-items:center;gap:24px;min-height:70px}
+.logo{margin-right:auto}.logo img{height:44px;width:auto}
+.nav{display:none;gap:26px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--cinza)}.nav a:hover{color:var(--texto)}
+.topo-site .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(min-width:960px){.nav{display:flex}}
+
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:var(--petroleo-esc)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,65,77,.05) 20%,rgba(8,40,48,.86) 82%)}
+.hero .w{position:relative;z-index:1;padding-top:120px;padding-bottom:48px;width:100%}
+.hero h1{font-size:clamp(38px,6vw,76px);font-weight:800;max-width:14ch}
+.hero .sub{font-size:19px;color:#DDEFF2;margin-top:16px;max-width:44ch}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .leg{position:absolute;right:20px;top:16px;z-index:1;font-size:13px;background:rgba(8,40,48,.7);padding:4px 10px;border-radius:999px}
+
+.numeros{background:var(--petroleo);color:#fff}
+.numeros ul{list-style:none;display:grid;gap:0}
+.numeros li{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.numeros b{display:block}
+.numeros li:last-child{border-bottom:0}
+.numeros b{font-size:28px;font-weight:800;white-space:nowrap}
+.numeros span{color:#CDE7EC;font-size:15px}
+@media(min-width:900px){.numeros ul{grid-template-columns:repeat(3,1fr)}.numeros li{border-bottom:0;border-right:1px solid rgba(255,255,255,.18);padding:28px 28px 28px 0;display:block}.numeros li+li{padding-left:28px}.numeros li:last-child{border-right:0}.numeros b{display:block}}
+
+.antes{padding:88px 0;background:var(--agua)}
+.antes .intro{color:var(--cinza);margin-top:12px;max-width:50ch}
+.pares{display:grid;gap:28px;margin-top:40px}
+.par{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linha)}
+.par img{width:100%}
+.par figcaption{padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700}
+.par figcaption span{font-weight:500;color:var(--cinza)}
+@media(min-width:900px){.pares{grid-template-columns:1.3fr 1fr}.pares .par:first-child{grid-row:span 2}}
+
+.serv{padding:88px 0}
+.serv .w{display:grid;gap:40px}
+.serv-foto{border-radius:14px;overflow:hidden;position:relative}
+.serv-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.serv-foto figcaption{position:absolute;left:12px;bottom:12px;background:rgba(8,40,48,.75);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px}
+.lista{list-style:none;counter-reset:s;margin-top:28px}
+.lista li{counter-increment:s;padding:20px 0;border-top:1px solid var(--linha);display:grid;grid-template-columns:44px 1fr;gap:2px 14px}
+.lista li::before{content:counter(s,decimal-leading-zero);font-weight:800;color:var(--petroleo);grid-row:span 2}
+.lista b{font-size:19px}
+.lista span{color:var(--cinza)}
+@media(min-width:900px){.serv .w{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}.serv-foto{position:sticky;top:96px}}
+
+.galeria{padding:0 0 88px}
+.galeria ul{list-style:none;display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:32px}
+.galeria li:first-child{grid-column:1/-1}
+.galeria figure{border-radius:12px;overflow:hidden;position:relative}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria figcaption{font-size:14px;color:var(--cinza);margin-top:8px}
+@media(min-width:900px){.galeria ul{grid-template-columns:repeat(4,1fr)}.galeria li:first-child{grid-column:span 2;grid-row:span 2}.galeria li:first-child img{aspect-ratio:auto;height:100%}}
+
+.zonas{background:var(--petroleo-esc);color:#fff;padding:72px 0}
+.zonas .w{display:grid;gap:24px}
+.zonas p{color:#CDE7EC;max-width:46ch;margin-top:12px}
+.zonas ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;align-self:center}
+.zonas li{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 20px;font-weight:700;font-size:18px}
+.zonas li.base{background:var(--laranja);border-color:var(--laranja);color:var(--laranja-ink)}
+@media(min-width:900px){.zonas .w{grid-template-columns:1fr 1fr;gap:60px}}
+
+.contacto{padding:88px 0}
+.contacto .w{display:grid;gap:40px}
+.cartao{background:var(--agua);border-radius:14px;padding:28px}
+.cartao h3{font-size:22px;margin-bottom:14px}
+.cartao dl{display:grid;gap:12px}
+.cartao dt{font-size:13px;font-weight:800;color:var(--petroleo);letter-spacing:.04em}
+.cartao dd a{font-weight:700}
+form{display:grid;gap:16px}
+fieldset{border:0}
+legend,label{font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--linha);border-radius:999px;font-weight:600;cursor:pointer}
+.chips label:hover{border-color:var(--petroleo)}
+.chips input:checked+label{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--laranja);outline-offset:3px}
+.campos{display:grid;gap:14px}
+.campo{display:grid;gap:6px}
+.campo input{font:inherit;font-size:16px;min-height:52px;padding:0 16px;border:1.5px solid var(--linha);border-radius:10px}
+.campo input:focus{outline:none;border-color:var(--petroleo);box-shadow:0 0 0 3px rgba(14,101,119,.18)}
+.campo [aria-invalid=true]{border-color:#C0392B}
+.erro{font-size:14px;color:#B03A2E}.erro:empty{display:none}
+form .btn{width:100%;min-height:56px}
+#estado{font-size:14px;color:var(--cinza)}
+#estado.ok{background:var(--agua);border:1px solid var(--linha);padding:14px 16px;border-radius:10px;color:var(--texto);font-size:16px}
+@media(min-width:620px){.campos{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.contacto .w{grid-template-columns:1.2fr .8fr;gap:64px;align-items:start}}
+
+.rod{background:#071F25;color:#9FB8BE;padding:44px 0 120px;font-size:15px}
+.rod .w{display:grid;gap:8px}
+.rod strong{color:#fff}
+.rod small{font-size:13px;color:#6F8B91;margin-top:12px}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha)}
+.barra .btn{min-height:52px}
+@media(min-width:900px){.barra{display:none}.rod{padding-bottom:44px}}
 </style>
 </head>
 <body>
-
 <style>
-.demo{background:var(--ink);color:#C9CED1;font-size:13px;line-height:1.45;padding:8px 24px;text-align:center}
-.demo strong{color:var(--obra);font-weight:600}
+.demo{background:#08414D;color:rgba(255,255,255,.78);font-size:13px;line-height:1.45;padding:8px 20px;text-align:center;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.demo strong{color:#fff;font-weight:600}
+.marca-agua{position:fixed;inset:0;z-index:40;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='20' y='140' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%2316212A' fill-opacity='0.05'%3EPR%C3%89VIA GRATUITA%3C/text%3E%3C/svg%3E")}
+.selo{position:fixed;left:12px;bottom:84px;z-index:45;display:flex;align-items:center;gap:8px;background:#16212A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;padding:9px 14px;border-radius:999px;border:0;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.selo .ponto{width:8px;height:8px;border-radius:50%;background:#F0A23B}
+@media(min-width:900px){.selo{bottom:20px;left:20px}}
+dialog.aviso{margin:auto;max-height:calc(100% - 32px);overflow:auto;border:0;border-radius:12px;padding:0;max-width:520px;width:calc(100% - 32px);color:#1C2226;box-shadow:0 20px 60px rgba(0,0,0,.3);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+dialog.aviso::backdrop{background:rgba(10,20,28,.62)}
+.aviso .topo{background:#08414D;color:#fff;padding:22px 26px}
+.aviso .topo p{font-size:14px;color:#F0A23B;font-weight:700;margin:0 0 4px}
+.aviso h2{font-size:28px;line-height:1.1;color:#fff;margin:0}
+.aviso .corpo{padding:22px 26px 26px;display:grid;gap:12px}
+.aviso .corpo p{margin:0}
+.aviso ul{padding-left:20px;display:grid;gap:6px;color:#34414B;margin:0}
+.aviso button{margin-top:8px;width:100%;min-height:50px;border:0;border-radius:8px;background:#08414D;color:#fff;font:700 16px system-ui,-apple-system,"Segoe UI",Arial,sans-serif;cursor:pointer}
 </style>
 <p class="demo"><strong>Prévia gratuita</strong> preparada pela Buscaon para mostrar como o site da Revestlar pode ficar. Não é o site oficial.</p>
-<style>
-.marca-agua{position:fixed;inset:0;z-index:40;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220'%3E%3Ctext x='20' y='140' transform='rotate(-24 170 110)' font-family='Arial,sans-serif' font-size='22' font-weight='700' fill='%2316212A' fill-opacity='0.055'%3EPR%C3%89VIA GRATUITA%3C/text%3E%3C/svg%3E")}
-.selo{position:fixed;left:12px;bottom:84px;z-index:45;display:flex;align-items:center;gap:8px;background:#16212A;color:#fff;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;box-shadow:0 4px 14px rgba(0,0,0,.18)}
-.selo .ponto{width:8px;height:8px;border-radius:50%;background:var(--obra)}
-@media(min-width:900px){.selo{bottom:20px;left:20px}}
-dialog.aviso{margin:auto;max-height:calc(100% - 32px);overflow:auto;border:0;border-radius:12px;padding:0;max-width:520px;width:calc(100% - 32px);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.3)}
-dialog.aviso::backdrop{background:rgba(10,20,28,.62)}
-.aviso .topo{background:#16212A;color:#fff;padding:22px 26px}
-.aviso .topo p{font-size:14px;color:var(--obra);font-weight:700;margin-bottom:4px}
-.aviso h2{font-size:28px;line-height:1.1;color:#fff}
-.aviso .corpo{padding:22px 26px 26px;display:grid;gap:12px;font-size:16px;line-height:1.55}
-.aviso ul{padding-left:20px;display:grid;gap:6px;color:#34414B}
-.aviso .btn{margin-top:8px;width:100%}
-</style>
 <div class="marca-agua" aria-hidden="true"></div>
 <button class="selo" type="button" id="abrir-aviso"><span class="ponto" aria-hidden="true"></span>Prévia gratuita, não é o site oficial</button>
 <dialog class="aviso" id="aviso" aria-labelledby="aviso-t">
@@ -50,254 +150,135 @@ dialog.aviso::backdrop{background:rgba(10,20,28,.62)}
     <p>Preparámos esta demonstração para mostrar como o site da <b>Revestlar</b> poderia ficar.</p>
     <ul>
       <li>Não é o site oficial da Revestlar e não foi feito em nome dela.</li>
-      <li>Usámos só informação que a Revestlar já publica (logótipo, contactos e serviços), para a prévia ser realista.</li>
+      <li>Usámos só informação que a Revestlar já publica (contactos, serviços e fotografias públicas), para a prévia ser realista.</li>
       <li>O formulário não envia nem guarda nenhum dado.</li>
       <li>Se a Revestlar não quiser esta prévia online, basta responder ao nosso e-mail e retiramo-la.</li>
     </ul>
-    <button class="btn btn-ard" type="button" id="fechar-aviso">Ver a prévia</button>
+    <button type="button" id="fechar-aviso">Ver a prévia</button>
   </div>
 </dialog>
 
-
-<style>
-.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--linha)}
-.top .w{display:flex;align-items:center;gap:24px;min-height:68px}
-.marca{font-weight:800;font-stretch:115%;font-size:20px;letter-spacing:-.3px;text-decoration:none;margin-right:auto;line-height:1.1}
-.marca span{display:block;font-weight:500;font-stretch:100%;font-size:13px;letter-spacing:0;color:var(--pedra)}
-.nav{display:none;gap:28px;font-size:15px}
-.nav a{text-decoration:none;color:var(--pedra);padding:10px 0}
-.nav a:hover{color:var(--ink)}
-.tel-top{display:none;font-weight:700;text-decoration:none;align-items:center;gap:8px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 20px;border-radius:6px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer;border:0;transition:background-color .2s cubic-bezier(.2,.8,.2,1)}
-.btn-obra{background:var(--obra);color:var(--obra-ink)}
-.btn-obra:hover{background:#FFC71A}
-.btn-ard{background:var(--ardosia);color:#fff}
-.btn-ard:hover{background:var(--ardosia-2)}
-.top-cta{display:none}
-@media(min-width:600px){.top-cta{display:inline-flex}}
-@media(min-width:900px){.nav{display:flex}.tel-top{display:inline-flex}}
-</style>
-<header class="top">
+<header class="topo-site">
   <div class="w">
-    <a class="marca logo" href="#"><img src="data:image/png;base64,{{B64:revestlar/img/logo.png}}" alt="Revestlar, Reabilitação e Renovação de Edifícios, Unip. Lda" style="height:46px;width:auto"></a>
-    <nav class="nav" aria-label="Secções">
-      <a href="#servicos">Serviços</a>
-      <a href="#obras">Obras</a>
-      <a href="#zonas">Zonas</a>
-      <a href="#contacto">Contactos</a>
-    </nav>
-    <a class="tel-top" href="tel:+351232774017"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>232 774 017</a>
-    <a class="btn btn-ard top-cta" href="#orcamento">Pedir orçamento</a>
+    <a class="logo" href="#"><img src="data:image/png;base64,{{B64:revestlar/img/logo.png}}" alt="Revestlar, Reabilitação e Renovação" width="156" height="59"></a>
+    <nav class="nav" aria-label="Secções"><a href="#antes">Antes e depois</a><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn btn-petroleo" href="#contacto">Pedir orçamento</a>
   </div>
 </header>
 
-<style>
-.hero{display:grid;background:var(--ardosia)}
-.hero-foto{position:relative;min-height:300px}
-.hero-foto img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.hero-foto figcaption{position:absolute;left:16px;bottom:14px;background:rgba(28,34,38,.78);color:#E8ECEE;font-size:13px;padding:5px 10px;border-radius:4px}
-.hero-painel{color:#fff;padding:40px 24px 44px}
-.hero h1{font-weight:800;font-stretch:112%;font-size:clamp(34px,4.4vw,54px);line-height:1.05;letter-spacing:-.8px;max-width:15ch;text-wrap:balance}
-.hero .sub{color:var(--sobre);margin-top:16px;max-width:42ch;font-size:18px}
-@media(min-width:980px){
-  .hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);min-height:calc(100vh - 104px);max-height:880px}
-  .hero-foto img{aspect-ratio:auto;position:absolute;inset:0}
-  .hero-painel{padding:56px 56px 56px 52px;display:flex;flex-direction:column;justify-content:center}
-}
-</style>
-<style>
-.form{margin-top:28px;display:grid;gap:16px}
-.form fieldset{border:0;display:grid;gap:10px}
-.form legend,.form label{font-weight:600;font-size:15px;color:#fff}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.chips input{position:absolute;opacity:0;width:1px;height:1px}
-.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid rgba(220,229,240,.45);border-radius:999px;font-weight:500;cursor:pointer;color:#fff}
-.chips label:hover{border-color:#fff}
-.chips input:checked+label{background:var(--obra);border-color:var(--obra);color:var(--obra-ink);font-weight:700}
-.chips input:focus-visible+label{outline:3px solid var(--obra);outline-offset:3px}
-.campos{display:grid;gap:14px}
-.campo{display:grid;gap:6px}
-.campo input{font:inherit;font-size:16px;min-height:50px;padding:0 14px;border:1.5px solid transparent;border-radius:6px;background:#fff;color:var(--ink)}
-.campo input:focus{border-color:var(--obra);outline:none;box-shadow:0 0 0 3px rgba(242,183,5,.35)}
-.campo input[aria-invalid=true]{border-color:#FFB3A8}
-.erro{font-size:14px;color:#FFD1CA;min-height:0}
-.erro:empty{display:none}
-.form .btn{width:100%;min-height:54px;font-size:17px}
-.nota{font-size:14px;color:var(--sobre)}
-.ok{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:6px;padding:14px 16px;color:#fff}
-@media(min-width:600px){.campos{grid-template-columns:1fr 1fr}}
-</style>
 <section class="hero" aria-labelledby="titulo">
-  <figure class="hero-foto">
-    <img src="data:image/jpeg;base64,{{B64:revestlar/img/etics-predio-viseu.jpg}}" alt="Prédio em Viseu antes e depois do isolamento térmico pelo exterior feito pela Revestlar" width="1400" height="723">
-    <figcaption>Prédio em Viseu, antes e depois (obra da Revestlar)</figcaption>
-  </figure>
-  <div class="hero-painel">
-    <h1 id="titulo">Isolamento, fachadas e renovação de edifícios.</h1>
+  <img src="data:image/jpeg;base64,{{B64:revestlar/img/moradia-carrinha.jpg}}" alt="Moradia moderna acabada pela Revestlar, com a carrinha da empresa à porta" width="1400" height="931">
+  <span class="leg">Obra da Revestlar</span>
+  <div class="w">
+    <h1 id="titulo">Fachadas que voltam a parecer novas.</h1>
     <p class="sub">Isolamento térmico pelo exterior (ETICS), impermeabilizações, pinturas e remodelação de interiores. Com sede em Viseu.</p>
-    <form class="form" id="orcamento" novalidate>
-      <fieldset>
-        <legend>Que trabalho precisa?</legend>
-        <div class="chips" role="radiogroup">
-          <input type="radio" name="tipo" id="t1" value="Isolamento (ETICS)" checked><label for="t1">Isolamento (ETICS)</label>
-          <input type="radio" name="tipo" id="t2" value="Fachadas"><label for="t2">Fachadas</label>
-          <input type="radio" name="tipo" id="t3" value="Impermeabilização"><label for="t3">Impermeabilização</label>
-          <input type="radio" name="tipo" id="t4" value="Pintura"><label for="t4">Pintura</label>
-          <input type="radio" name="tipo" id="t5" value="Interiores"><label for="t5">Interiores</label>
-          <input type="radio" name="tipo" id="t6" value="Outro"><label for="t6">Outro</label>
-        </div>
-      </fieldset>
-      <div class="campos">
-        <div class="campo"><label for="nome">Nome</label><input id="nome" name="nome" autocomplete="name"><span class="erro" id="nome-e"></span></div>
-        <div class="campo"><label for="tel">Telefone</label><input id="tel" name="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="erro" id="tel-e"></span></div>
-      </div>
-      <button class="btn btn-obra" type="submit">Pedir orçamento</button>
-      <p class="nota" id="estado">Prévia de demonstração: o formulário ainda não envia dados.</p>
-    </form>
+    <div class="acoes"><a class="btn btn-laranja" href="#contacto">Pedir orçamento</a><a class="btn btn-vidro" href="tel:+351927562059">Ligar 927 562 059</a></div>
   </div>
 </section>
 
-<style>
-.factos{border-bottom:1px solid var(--linha)}
-.factos ul{list-style:none;display:grid;gap:0}
-.factos li{display:flex;gap:14px;align-items:flex-start;padding:22px 0;border-top:1px solid var(--linha)}
-.factos li:first-child{border-top:0}
-.factos .icon{color:var(--ardosia);margin-top:2px}
-.factos b{display:block;font-weight:700}
-.factos span{color:var(--pedra);font-size:15px}
-.amostra{font-size:13px;color:var(--pedra);padding-bottom:16px}
-@media(min-width:900px){.factos ul{grid-template-columns:repeat(3,minmax(0,1fr))}.factos li{border-top:0;border-left:1px solid var(--linha);padding:28px 28px}.factos li:first-child{border-left:0;padding-left:0}}
-</style>
-<section class="factos" aria-label="Resumo">
+<section class="numeros" aria-label="Em resumo">
   <div class="w">
     <ul>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><div><b>4,9 no Google</b><span>7 avaliações de clientes</span></div></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><b>Abraveses, Viseu</b><span>Av. Ten.-Cor. Silva Simões, Lote 133, Loja E</span></div></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>232 774 017</b><span>Telemóvel 927 562 059</span></div></li>
+      <li><b>4,9 no Google</b><span>7 avaliações de clientes</span></li>
+      <li><b>4 distritos</b><span>Aveiro, Porto, Viseu e Coimbra em destaque</span></li>
+      <li><b>Alvará 106005-PUB</b><span>Empresa de construção com alvará</span></li>
     </ul>
   </div>
 </section>
 
-<style>
-.serv{padding:88px 0 80px}
-.serv .w{display:grid;gap:40px}
-h2{font-weight:800;font-stretch:110%;font-size:clamp(30px,3.4vw,42px);line-height:1.08;letter-spacing:-.6px;text-wrap:balance}
-.serv .intro p{color:var(--pedra);margin-top:14px;max-width:38ch}
-.serv .intro .btn{margin-top:24px}
-.lista{list-style:none;display:grid}
-.lista li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 16px;padding:20px 0;border-top:1px solid var(--linha)}
-.lista li:last-child{border-bottom:1px solid var(--linha)}
-.lista .icon{grid-row:span 2;width:28px;height:28px;color:var(--ardosia);margin-top:2px}
-.lista b{font-weight:700;font-size:19px}
-.lista span{color:var(--pedra)}
-@media(min-width:900px){.serv .w{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px}.serv .intro{position:sticky;top:110px;align-self:start}}
-</style>
+<section class="antes" id="antes">
+  <div class="w">
+    <h2>Antes e depois</h2>
+    <p class="intro">Prédios e moradias em Viseu, antes e depois da intervenção da Revestlar.</p>
+    <div class="pares">
+      <figure class="par"><img src="data:image/jpeg;base64,{{B64:revestlar/img/etics-predio-viseu.jpg}}" alt="Prédio em Viseu antes e depois do isolamento térmico pelo exterior" loading="lazy" width="1400" height="723"><figcaption>Isolamento pelo exterior (ETICS)<span>Prédio, Viseu</span></figcaption></figure>
+      <figure class="par"><img src="data:image/jpeg;base64,{{B64:revestlar/img/predio-viseu.jpg}}" alt="Prédio em Viseu antes e depois da reabilitação da fachada" loading="lazy" width="1000" height="455"><figcaption>Reabilitação de fachada<span>Prédio, Viseu</span></figcaption></figure>
+      <figure class="par"><img src="data:image/jpeg;base64,{{B64:revestlar/img/pintura-predio-viseu.jpg}}" alt="Prédio em Viseu com andaimes e depois de pintado" loading="lazy" width="1000" height="447"><figcaption>Pintura de prédio<span>Viseu</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="serv" id="servicos">
   <div class="w">
-    <div class="intro">
+    <figure class="serv-foto"><img src="data:image/jpeg;base64,{{B64:revestlar/img/fachada-elevador.jpg}}" alt="Técnico da Revestlar numa plataforma elevatória a trabalhar numa fachada" loading="lazy" width="1000" height="1338"><figcaption>Em obra</figcaption></figure>
+    <div>
       <h2>O que fazemos</h2>
-      <p>Reabilitação, remodelação e renovação de edifícios, revestimentos e impermeabilizações.</p>
-      <a class="btn btn-ard" href="#orcamento">Pedir orçamento</a>
+      <ol class="lista">
+        <li><b>Isolamento térmico e acústico</b><span>Isolamento térmico pelo exterior (ETICS) e isolamento acústico de paredes, chão e tetos.</span></li>
+        <li><b>Reabilitação de edifícios</b><span>Reparação e renovação de fachadas.</span></li>
+        <li><b>Impermeabilizações</b><span>Terraços e coberturas.</span></li>
+        <li><b>Pinturas</b><span>Fachadas e prédios.</span></li>
+        <li><b>Remodelação de interiores</b><span>Tetos, paredes e divisórias em gesso cartonado.</span></li>
+        <li><b>Revestimentos e pavimentos</b><span>Acabamento de pisos e paredes.</span></li>
+      </ol>
     </div>
-    <ul class="lista">
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><b>Isolamento térmico e acústico</b><span>Isolamento térmico pelo exterior (ETICS) e isolamento acústico de paredes, chão e tetos.</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h10v17"/><path d="M15 9h4v12"/><path d="M8 8h1M11 8h1M8 12h1M11 12h1M8 16h1M11 16h1"/></svg><b>Reabilitação de edifícios</b><span>Reparação e renovação de fachadas.</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg><b>Impermeabilizações</b><span>Impermeabilização de terraços e coberturas.</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h12v5H4z"/><path d="M16 6.5h3v5h-8v3"/><path d="M10 14.5h2v6h-2z"/></svg><b>Pinturas</b><span>Pintura de fachadas e de prédios.</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg><b>Remodelação de interiores</b><span>Tetos, paredes e divisórias em gesso cartonado.</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M4 12h16M12 4v16"/></svg><b>Revestimentos e pavimentos</b><span>Acabamento de pisos e paredes.</span></li>
-    </ul>
   </div>
 </section>
 
-<style>
-.gal{background:var(--granito);padding:84px 0}
-.gal .intro{color:var(--pedra);margin-top:12px;max-width:52ch}
-.gal ul{list-style:none;display:grid;gap:28px;margin-top:36px}
-.gal img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#fff;border:1px solid var(--linha);border-radius:4px;background:var(--linha)}
-.gal figcaption{margin-top:10px;font-weight:600}
-.gal figcaption span{display:block;font-weight:400;color:var(--pedra);font-size:15px}
-@media(min-width:900px){.gal ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-<section class="gal" id="obras">
+<section class="galeria" id="obras">
   <div class="w">
-    <h2>Obras em Viseu</h2>
-    <p class="intro">Alguns trabalhos da Revestlar na cidade.</p>
+    <h2>Em obra</h2>
     <ul>
-      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/predio-viseu.jpg}}" alt="Prédio em Viseu antes e depois da obra da Revestlar" loading="lazy" width="900" height="675"><figcaption>Prédio<span>Viseu</span></figcaption></figure></li>
-      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/pintura-predio-viseu.jpg}}" alt="Prédio em Viseu com andaimes e depois de pintado" loading="lazy" width="900" height="675"><figcaption>Pintura de prédio<span>Viseu</span></figcaption></figure></li>
-      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/gesso-cartonado-viseu.jpg}}" alt="Interior de moradia com tetos e paredes em gesso cartonado" loading="lazy" width="900" height="675"><figcaption>Gesso cartonado numa moradia<span>Viseu</span></figcaption></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/carrinha-andaime.jpg}}" alt="Carrinha da Revestlar junto a uma moradia com andaime" loading="lazy" width="1000" height="750"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/moradia-acabada.jpg}}" alt="Moradia moderna acabada" loading="lazy" width="1000" height="750"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/predio-andaime.jpg}}" alt="Prédio em obra com andaimes" loading="lazy" width="1000" height="750"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/interior-gesso.jpg}}" alt="Interior com paredes em gesso cartonado a acabar" loading="lazy" width="800" height="600"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/gesso-cartonado-viseu.jpg}}" alt="Interior de moradia em Viseu com tetos e paredes em gesso cartonado" loading="lazy" width="1000" height="547"></figure></li>
     </ul>
   </div>
 </section>
 
-<style>
-.zonas{padding:84px 0}
-.zonas .w{display:grid;gap:28px}
-.zonas ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
-.zonas li{border:1.5px solid var(--linha);border-radius:999px;padding:8px 16px;font-weight:500}
-.zonas li.principal{background:var(--ardosia);border-color:var(--ardosia);color:#fff;font-weight:700}
-.zonas p{color:var(--pedra);max-width:46ch}
-@media(min-width:900px){.zonas .w{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:start}}
-</style>
 <section class="zonas" id="zonas">
   <div class="w">
-    <div>
-      <h2>Onde trabalhamos</h2>
-      <p style="margin-top:14px">Com sede em Viseu, a Revestlar trabalha em todo o país, com especial destaque para os distritos de Aveiro, Porto, Viseu e Coimbra.</p>
-    </div>
-    <ul>
-      <li class="principal">Viseu</li><li>Aveiro</li><li>Porto</li><li>Coimbra</li>
-    </ul>
+    <div><h2>Onde trabalhamos</h2><p>Com sede em Viseu, a Revestlar trabalha em todo o país, com especial destaque para os distritos de Aveiro, Porto, Viseu e Coimbra.</p></div>
+    <ul><li class="base">Viseu</li><li>Aveiro</li><li>Porto</li><li>Coimbra</li></ul>
   </div>
 </section>
 
-<style>
-.fecho{background:var(--ardosia);color:#fff;padding:72px 0}
-.fecho .w{display:grid;gap:24px;align-items:center}
-.fecho p{color:var(--sobre);margin-top:10px}
-.fecho .acoes{display:flex;flex-wrap:wrap;gap:12px}
-.btn-linha{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
-.btn-linha:hover{background:rgba(255,255,255,.1)}
-@media(min-width:900px){.fecho .w{grid-template-columns:minmax(0,1fr) auto;gap:48px}}
-</style>
-<section class="fecho" id="contacto">
+<section class="contacto" id="contacto">
   <div class="w">
     <div>
-      <h2>Quer renovar um edifício?</h2>
-      <p>Ligue para o 232 774 017 ou 927 562 059 ou escreva para geral@revestlar.pt.</p>
+      <h2>Pedir orçamento</h2>
+      <p style="color:var(--cinza);margin:12px 0 28px;max-width:44ch">Num site real, cada pedido chega ao e-mail da Revestlar com o nome, o telefone e o tipo de trabalho.</p>
+      <form id="orcamento-form" novalidate>
+        <fieldset>
+          <legend>Que trabalho precisa?</legend>
+          <div class="chips">
+            <input type="radio" name="tipo" id="c1" checked><label for="c1">Isolamento (ETICS)</label>
+            <input type="radio" name="tipo" id="c2"><label for="c2">Fachada</label>
+            <input type="radio" name="tipo" id="c3"><label for="c3">Impermeabilização</label>
+            <input type="radio" name="tipo" id="c4"><label for="c4">Pintura</label>
+            <input type="radio" name="tipo" id="c5"><label for="c5">Interiores</label>
+            <input type="radio" name="tipo" id="c6"><label for="c6">Outro</label>
+          </div>
+        </fieldset>
+        <div class="campos">
+          <div class="campo"><label for="nome">Nome</label><input id="nome" autocomplete="name"><span class="erro" id="nome-e"></span></div>
+          <div class="campo"><label for="tel">Telefone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="erro" id="tel-e"></span></div>
+        </div>
+        <button class="btn btn-laranja" type="submit">Pedir orçamento</button>
+        <p id="estado">Prévia de demonstração: este formulário ainda não envia dados.</p>
+      </form>
     </div>
-    <div class="acoes">
-      <a class="btn btn-obra" href="#orcamento">Pedir orçamento</a>
-      <a class="btn btn-linha" href="tel:+351232774017">Ligar</a>
-      <a class="btn btn-linha" href="mailto:geral@revestlar.pt">Enviar e-mail</a>
-    </div>
+    <aside class="cartao">
+      <h3>Revestlar</h3>
+      <dl>
+        <div><dt>TELEFONE</dt><dd><a href="tel:+351232774017">232 774 017</a> · <a href="tel:+351927562059">927 562 059</a></dd></div>
+        <div><dt>E-MAIL</dt><dd><a href="mailto:geral@revestlar.pt">geral@revestlar.pt</a></dd></div>
+        <div><dt>MORADA</dt><dd>Av. Tenente-Coronel Silva Simões, Lote 133, R/C, Loja E, Abraveses, 3515-150 Viseu</dd></div>
+      </dl>
+    </aside>
   </div>
 </section>
 
-<style>
-.rod{background:var(--ink);color:#B9C0C4;padding:40px 0 112px;font-size:15px}
-.rod .w{display:grid;gap:6px}
-.rod strong{color:#fff;font-weight:700;font-stretch:110%;font-size:18px}
-.rod small{font-size:13px;color:#8E979C;margin-top:10px}
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha)}
-.barra .btn{min-height:50px}
-@media(min-width:900px){.barra{display:none}.rod{padding-bottom:40px}}
-</style>
 <footer class="rod">
   <div class="w">
     <strong>Revestlar, Reabilitação e Renovação de Edifícios, Unip. Lda</strong>
-    <span>Avenida Tenente-Coronel Silva Simões, Lote 133, R/C, Loja E, Abraveses, 3515-150 Viseu</span>
-    <span>Telefone <a href="tel:+351232774017">232 774 017</a> · Telemóvel <a href="tel:+351927562059">927 562 059</a></span>
-    <span><a href="mailto:geral@revestlar.pt">geral@revestlar.pt</a> · Alvará 106005-PUB</span>
-    <small>Prévia de demonstração preparada pela Buscaon com a informação pública da Revestlar. Não é o site oficial.</small>
+    <span>Alvará 106005-PUB</span>
+    <small>Prévia de demonstração preparada pela Buscaon com a informação e as fotografias públicas da Revestlar. Não é o site oficial.</small>
   </div>
 </footer>
-<nav class="barra" aria-label="Contacto rápido">
-  <a class="btn btn-ard" href="tel:+351232774017">Ligar</a>
-  <a class="btn btn-obra" href="#orcamento">Pedir orçamento</a>
-</nav>
-
+<nav class="barra" aria-label="Contacto rápido"><a class="btn btn-petroleo" href="tel:+351232774017">Ligar</a><a class="btn btn-laranja" href="#contacto">Pedir orçamento</a></nav>
 <script>
 {
   const d=document.getElementById('aviso');
@@ -308,19 +289,19 @@ h2{font-weight:800;font-stretch:110%;font-size:clamp(30px,3.4vw,42px);line-heigh
   if(!visto&&!location.search.includes('captura'))abrir();
 }
 {
-  const f=document.getElementById('orcamento');
-  const campos=[['nome','Escreva o seu nome.',v=>v.trim().length>1],['tel','Escreva um telefone com 9 dígitos.',v=>/^\s*(\+?351)?\s*9\d{2}\s?\d{3}\s?\d{3}\s*$|^\s*2\d{8}\s*$/.test(v)]];
-  const marcar=(id,msg)=>{const i=document.getElementById(id);i.setAttribute('aria-invalid',msg?'true':'false');i.setAttribute('aria-describedby',id+'-e');document.getElementById(id+'-e').textContent=msg||''};
-  campos.forEach(([id])=>document.getElementById(id).addEventListener('input',()=>marcar(id,'')));
-  f.addEventListener('submit',e=>{
-    e.preventDefault();
-    let primeiro=null;
-    campos.forEach(([id,msg,ok])=>{const v=document.getElementById(id).value;if(ok(v)){marcar(id,'')}else{marcar(id,msg);primeiro=primeiro||id}});
-    if(primeiro){document.getElementById(primeiro).focus();return}
-    const est=document.getElementById('estado');
-    est.className='ok';
-    est.textContent='Isto é uma demonstração: num site real, este pedido chegava ao e-mail da Revestlar.';
-  });
+  const f=document.getElementById('orcamento-form');
+  if(f){
+    const regras=[['nome','Escreva o seu nome.',v=>v.trim().length>1],['tel','Escreva um telefone com 9 dígitos.',v=>/^\s*(\+?351)?\s*[29]\d{2}\s?\d{3}\s?\d{3}\s*$/.test(v)]];
+    const marcar=(id,msg)=>{const i=document.getElementById(id);i.setAttribute('aria-invalid',msg?'true':'false');i.setAttribute('aria-describedby',id+'-e');document.getElementById(id+'-e').textContent=msg||''};
+    regras.forEach(([id])=>document.getElementById(id).addEventListener('input',()=>marcar(id,'')));
+    f.addEventListener('submit',e=>{
+      e.preventDefault();let primeiro=null;
+      regras.forEach(([id,msg,ok])=>{if(ok(document.getElementById(id).value)){marcar(id,'')}else{marcar(id,msg);primeiro=primeiro||id}});
+      if(primeiro){document.getElementById(primeiro).focus();return}
+      const est=document.getElementById('estado');est.classList.add('ok');
+      est.textContent='Isto é uma demonstração: num site real, este pedido chegava agora ao e-mail da Revestlar.';
+    });
+  }
 }
 </script>
 </body>
