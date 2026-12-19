@@ -48,6 +48,8 @@ A Data entrada · B Pesquisa · C Nome · D Categoria · E Localidade · F Morad
 
 ## 2. Verificar e pontuar
 
+**Como abrir páginas (sem pedir aprovação):** abre os sites dos leads, o Facebook, o Google Maps, os diretórios e o link da prévia no navegador da nuvem (Playwright com `proxy={"server": "http://127.0.0.1:42585"}`) ou com `curl`. Não uses a ferramenta de leitura de páginas web (agente web-fetch): pede aprovação para sites que não vieram de uma pesquisa, e a tarefa fica parada. A ligação só abre `https`: se um site só abre por `http` (ou o `https` redireciona para `http`), regista "sem HTTPS" como problema grave. O Facebook mostra a página "Sobre" (morada, telefone, e-mail, site) de algumas páginas sem sessão iniciada; quando pede sessão, regista "Facebook só com sessão iniciada". O Racius e o Empresite às vezes bloqueiam; usa o Iberinform ou a pesquisa web.
+
 **Confirmar se há site (4 verificações):** o campo site da exportação do Outscraper (se houver), pesquisa por nome + localidade, pesquisa pelo telefone, e a secção "Sobre" do Facebook ou Instagram.
 - Nada encontrado: "Sem site".
 - Só Facebook, Instagram, Linktree, OLX, Fixando, Zaask: "Só redes".
