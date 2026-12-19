@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Revestlar, Viseu (prévia gratuita)</title>
+<style>
+@font-face{font-family:Manrope;src:url(data:font/woff2;base64,{{B64:sistema/fontes/manrope.woff2}}) format("woff2");font-weight:200 800;font-display:swap}
+:root{--petroleo:#0E6577;--petroleo-esc:#08414D;--agua:#E6F3F5;--linha:#D3E3E6;--texto:#122429;--cinza:#53666C;--laranja:#F0A23B;--laranja-ink:#2A1700}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--texto);background:#fff;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+.w{max-width:1200px;margin-inline:auto;padding-inline:20px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:999px;font:inherit;font-weight:800;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:background-color .2s}
+.btn-laranja{background:var(--laranja);color:var(--laranja-ink)}.btn-laranja:hover{background:#F6B458}
+.btn-petroleo{background:var(--petroleo);color:#fff}.btn-petroleo:hover{background:#127C91}
+.btn-vidro{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.5)}.btn-vidro:hover{background:rgba(255,255,255,.24)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.topo-site{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linha)}
+.topo-site .w{display:flex;align-items:center;gap:24px;min-height:70px}
+.logo{margin-right:auto}.logo img{height:44px;width:auto}
+.nav{display:none;gap:26px;font-size:15px;font-weight:600}
+.nav a{text-decoration:none;color:var(--cinza)}.nav a:hover{color:var(--texto)}
+.topo-site .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(min-width:960px){.nav{display:flex}}
+
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:var(--petroleo-esc)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,65,77,.05) 20%,rgba(8,40,48,.86) 82%)}
+.hero .w{position:relative;z-index:1;padding-top:120px;padding-bottom:48px;width:100%}
+.hero h1{font-size:clamp(38px,6vw,76px);font-weight:800;max-width:14ch}
+.hero .sub{font-size:19px;color:#DDEFF2;margin-top:16px;max-width:44ch}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .leg{position:absolute;right:20px;top:16px;z-index:1;font-size:13px;background:rgba(8,40,48,.7);padding:4px 10px;border-radius:999px}
+
+.numeros{background:var(--petroleo);color:#fff}
+.numeros ul{list-style:none;display:grid;gap:0}
+.numeros li{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.numeros b{display:block}
+.numeros li:last-child{border-bottom:0}
+.numeros b{font-size:28px;font-weight:800;white-space:nowrap}
+.numeros span{color:#CDE7EC;font-size:15px}
+@media(min-width:900px){.numeros ul{grid-template-columns:repeat(3,1fr)}.numeros li{border-bottom:0;border-right:1px solid rgba(255,255,255,.18);padding:28px 28px 28px 0;display:block}.numeros li+li{padding-left:28px}.numeros li:last-child{border-right:0}.numeros b{display:block}}
+
+.antes{padding:88px 0;background:var(--agua)}
+.antes .intro{color:var(--cinza);margin-top:12px;max-width:50ch}
+.pares{display:grid;gap:28px;margin-top:40px}
+.par{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linha)}
+.par img{width:100%}
+.par figcaption{padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700}
+.par figcaption span{font-weight:500;color:var(--cinza)}
+@media(min-width:900px){.pares{grid-template-columns:1.3fr 1fr}.pares .par:first-child{grid-row:span 2}}
+
+.serv{padding:88px 0}
+.serv .w{display:grid;gap:40px}
+.serv-foto{border-radius:14px;overflow:hidden;position:relative}
+.serv-foto img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.serv-foto figcaption{position:absolute;left:12px;bottom:12px;background:rgba(8,40,48,.75);color:#fff;font-size:13px;padding:4px 10px;border-radius:999px}
+.lista{list-style:none;counter-reset:s;margin-top:28px}
+.lista li{counter-increment:s;padding:20px 0;border-top:1px solid var(--linha);display:grid;grid-template-columns:44px 1fr;gap:2px 14px}
+.lista li::before{content:counter(s,decimal-leading-zero);font-weight:800;color:var(--petroleo);grid-row:span 2}
+.lista b{font-size:19px}
+.lista span{color:var(--cinza)}
+@media(min-width:900px){.serv .w{grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}.serv-foto{position:sticky;top:96px}}
+
+.galeria{padding:0 0 88px}
+.galeria ul{list-style:none;display:grid;gap:12px;grid-template-columns:1fr 1fr;margin-top:32px}
+.galeria li:first-child{grid-column:1/-1}
+.galeria figure{border-radius:12px;overflow:hidden;position:relative}
+.galeria img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.galeria figcaption{font-size:14px;color:var(--cinza);margin-top:8px}
+@media(min-width:900px){.galeria ul{grid-template-columns:repeat(4,1fr)}.galeria li:first-child{grid-column:span 2;grid-row:span 2}.galeria li:first-child img{aspect-ratio:auto;height:100%}}
+
+.zonas{background:var(--petroleo-esc);color:#fff;padding:72px 0}
+.zonas .w{display:grid;gap:24px}
+.zonas p{color:#CDE7EC;max-width:46ch;margin-top:12px}
+.zonas ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;align-self:center}
+.zonas li{border:1.5px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 20px;font-weight:700;font-size:18px}
+.zonas li.base{background:var(--laranja);border-color:var(--laranja);color:var(--laranja-ink)}
+@media(min-width:900px){.zonas .w{grid-template-columns:1fr 1fr;gap:60px}}
+
+.contacto{padding:88px 0}
+.contacto .w{display:grid;gap:40px}
+.cartao{background:var(--agua);border-radius:14px;padding:28px}
+.cartao h3{font-size:22px;margin-bottom:14px}
+.cartao dl{display:grid;gap:12px}
+.cartao dt{font-size:13px;font-weight:800;color:var(--petroleo);letter-spacing:.04em}
+.cartao dd a{font-weight:700}
+form{display:grid;gap:16px}
+fieldset{border:0}
+legend,label{font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--linha);border-radius:999px;font-weight:600;cursor:pointer}
+.chips label:hover{border-color:var(--petroleo)}
+.chips input:checked+label{background:var(--petroleo);border-color:var(--petroleo);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--laranja);outline-offset:3px}
+.campos{display:grid;gap:14px}
+.campo{display:grid;gap:6px}
+.campo input{font:inherit;font-size:16px;min-height:52px;padding:0 16px;border:1.5px solid var(--linha);border-radius:10px}
+.campo input:focus{outline:none;border-color:var(--petroleo);box-shadow:0 0 0 3px rgba(14,101,119,.18)}
+.campo [aria-invalid=true]{border-color:#C0392B}
+.erro{font-size:14px;color:#B03A2E}.erro:empty{display:none}
+form .btn{width:100%;min-height:56px}
+#estado{font-size:14px;color:var(--cinza)}
+#estado.ok{background:var(--agua);border:1px solid var(--linha);padding:14px 16px;border-radius:10px;color:var(--texto);font-size:16px}
+@media(min-width:620px){.campos{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.contacto .w{grid-template-columns:1.2fr .8fr;gap:64px;align-items:start}}
+
+.rod{background:#071F25;color:#9FB8BE;padding:44px 0 120px;font-size:15px}
+.rod .w{display:grid;gap:8px}
+.rod strong{color:#fff}
+.rod small{font-size:13px;color:#6F8B91;margin-top:12px}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--linha)}
+.barra .btn{min-height:52px}
+@media(min-width:900px){.barra{display:none}.rod{padding-bottom:44px}}
+</style>
+</head>
+<body>
+{{TOPO}}
+<header class="topo-site">
+  <div class="w">
+    <a class="logo" href="#"><img src="data:image/png;base64,{{B64:revestlar/img/logo.png}}" alt="Revestlar, Reabilitação e Renovação" width="156" height="59"></a>
+    <nav class="nav" aria-label="Secções"><a href="#antes">Antes e depois</a><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#contacto">Contacto</a></nav>
+    <a class="btn btn-petroleo" href="#contacto">Pedir orçamento</a>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="titulo">
+  <img src="data:image/jpeg;base64,{{B64:revestlar/img/moradia-carrinha.jpg}}" alt="Moradia moderna acabada pela Revestlar, com a carrinha da empresa à porta" width="1400" height="931">
+  <span class="leg">Obra da Revestlar</span>
+  <div class="w">
+    <h1 id="titulo">Fachadas que voltam a parecer novas.</h1>
+    <p class="sub">Isolamento térmico pelo exterior (ETICS), impermeabilizações, pinturas e remodelação de interiores. Com sede em Viseu.</p>
+    <div class="acoes"><a class="btn btn-laranja" href="#contacto">Pedir orçamento</a><a class="btn btn-vidro" href="tel:+351927562059">Ligar 927 562 059</a></div>
+  </div>
+</section>
+
+<section class="numeros" aria-label="Em resumo">
+  <div class="w">
+    <ul>
+      <li><b>4,9 no Google</b><span>7 avaliações de clientes</span></li>
+      <li><b>4 distritos</b><span>Aveiro, Porto, Viseu e Coimbra em destaque</span></li>
+      <li><b>Alvará 106005-PUB</b><span>Empresa de construção com alvará</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="antes" id="antes">
+  <div class="w">
+    <h2>Antes e depois</h2>
+    <p class="intro">Prédios e moradias em Viseu, antes e depois da intervenção da Revestlar.</p>
+    <div class="pares">
+      <figure class="par"><img src="data:image/jpeg;base64,{{B64:revestlar/img/etics-predio-viseu.jpg}}" alt="Prédio em Viseu antes e depois do isolamento térmico pelo exterior" loading="lazy" width="1400" height="723"><figcaption>Isolamento pelo exterior (ETICS)<span>Prédio, Viseu</span></figcaption></figure>
+      <figure class="par"><img src="data:image/jpeg;base64,{{B64:revestlar/img/predio-viseu.jpg}}" alt="Prédio em Viseu antes e depois da reabilitação da fachada" loading="lazy" width="1000" height="455"><figcaption>Reabilitação de fachada<span>Prédio, Viseu</span></figcaption></figure>
+      <figure class="par"><img src="data:image/jpeg;base64,{{B64:revestlar/img/pintura-predio-viseu.jpg}}" alt="Prédio em Viseu com andaimes e depois de pintado" loading="lazy" width="1000" height="447"><figcaption>Pintura de prédio<span>Viseu</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="serv" id="servicos">
+  <div class="w">
+    <figure class="serv-foto"><img src="data:image/jpeg;base64,{{B64:revestlar/img/fachada-elevador.jpg}}" alt="Técnico da Revestlar numa plataforma elevatória a trabalhar numa fachada" loading="lazy" width="1000" height="1338"><figcaption>Em obra</figcaption></figure>
+    <div>
+      <h2>O que fazemos</h2>
+      <ol class="lista">
+        <li><b>Isolamento térmico e acústico</b><span>Isolamento térmico pelo exterior (ETICS) e isolamento acústico de paredes, chão e tetos.</span></li>
+        <li><b>Reabilitação de edifícios</b><span>Reparação e renovação de fachadas.</span></li>
+        <li><b>Impermeabilizações</b><span>Terraços e coberturas.</span></li>
+        <li><b>Pinturas</b><span>Fachadas e prédios.</span></li>
+        <li><b>Remodelação de interiores</b><span>Tetos, paredes e divisórias em gesso cartonado.</span></li>
+        <li><b>Revestimentos e pavimentos</b><span>Acabamento de pisos e paredes.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="galeria" id="obras">
+  <div class="w">
+    <h2>Em obra</h2>
+    <ul>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/carrinha-andaime.jpg}}" alt="Carrinha da Revestlar junto a uma moradia com andaime" loading="lazy" width="1000" height="750"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/moradia-acabada.jpg}}" alt="Moradia moderna acabada" loading="lazy" width="1000" height="750"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/predio-andaime.jpg}}" alt="Prédio em obra com andaimes" loading="lazy" width="1000" height="750"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/interior-gesso.jpg}}" alt="Interior com paredes em gesso cartonado a acabar" loading="lazy" width="800" height="600"></figure></li>
+      <li><figure><img src="data:image/jpeg;base64,{{B64:revestlar/img/gesso-cartonado-viseu.jpg}}" alt="Interior de moradia em Viseu com tetos e paredes em gesso cartonado" loading="lazy" width="1000" height="547"></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="zonas" id="zonas">
+  <div class="w">
+    <div><h2>Onde trabalhamos</h2><p>Com sede em Viseu, a Revestlar trabalha em todo o país, com especial destaque para os distritos de Aveiro, Porto, Viseu e Coimbra.</p></div>
+    <ul><li class="base">Viseu</li><li>Aveiro</li><li>Porto</li><li>Coimbra</li></ul>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="w">
+    <div>
+      <h2>Pedir orçamento</h2>
+      <p style="color:var(--cinza);margin:12px 0 28px;max-width:44ch">Num site real, cada pedido chega ao e-mail da Revestlar com o nome, o telefone e o tipo de trabalho.</p>
+      <form id="orcamento-form" novalidate>
+        <fieldset>
+          <legend>Que trabalho precisa?</legend>
+          <div class="chips">
+            <input type="radio" name="tipo" id="c1" checked><label for="c1">Isolamento (ETICS)</label>
+            <input type="radio" name="tipo" id="c2"><label for="c2">Fachada</label>
+            <input type="radio" name="tipo" id="c3"><label for="c3">Impermeabilização</label>
+            <input type="radio" name="tipo" id="c4"><label for="c4">Pintura</label>
+            <input type="radio" name="tipo" id="c5"><label for="c5">Interiores</label>
+            <input type="radio" name="tipo" id="c6"><label for="c6">Outro</label>
+          </div>
+        </fieldset>
+        <div class="campos">
+          <div class="campo"><label for="nome">Nome</label><input id="nome" autocomplete="name"><span class="erro" id="nome-e"></span></div>
+          <div class="campo"><label for="tel">Telefone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="erro" id="tel-e"></span></div>
+        </div>
+        <button class="btn btn-laranja" type="submit">Pedir orçamento</button>
+        <p id="estado">Prévia de demonstração: este formulário ainda não envia dados.</p>
+      </form>
+    </div>
+    <aside class="cartao">
+      <h3>Revestlar</h3>
+      <dl>
+        <div><dt>TELEFONE</dt><dd><a href="tel:+351232774017">232 774 017</a> · <a href="tel:+351927562059">927 562 059</a></dd></div>
+        <div><dt>E-MAIL</dt><dd><a href="mailto:geral@revestlar.pt">geral@revestlar.pt</a></dd></div>
+        <div><dt>MORADA</dt><dd>Av. Tenente-Coronel Silva Simões, Lote 133, R/C, Loja E, Abraveses, 3515-150 Viseu</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<footer class="rod">
+  <div class="w">
+    <strong>Revestlar, Reabilitação e Renovação de Edifícios, Unip. Lda</strong>
+    <span>Alvará 106005-PUB</span>
+    <small>Prévia de demonstração preparada pela Buscaon com a informação e as fotografias públicas da Revestlar. Não é o site oficial.</small>
+  </div>
+</footer>
+<nav class="barra" aria-label="Contacto rápido"><a class="btn btn-petroleo" href="tel:+351232774017">Ligar</a><a class="btn btn-laranja" href="#contacto">Pedir orçamento</a></nav>
+{{JS}}
+</body>
+</html>

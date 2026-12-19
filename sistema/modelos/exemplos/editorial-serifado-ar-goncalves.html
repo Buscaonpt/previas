@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Construções A.R. Gonçalves, Viseu (prévia gratuita)</title>
+<style>
+@font-face{font-family:Fraunces;src:url(data:font/woff2;base64,{{B64:sistema/fontes/fraunces.woff2}}) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Manrope;src:url(data:font/woff2;base64,{{B64:sistema/fontes/manrope.woff2}}) format("woff2");font-weight:200 800;font-display:swap}
+:root{--creme:#F6F1E7;--creme-2:#EDE5D5;--cafe:#2A1E16;--cafe-2:#3C2C20;--ouro:#B8975A;--ouro-claro:#D9BE86;--bordo:#7A2318;--texto:#2A1E16;--cinza:#6B5F53;--linha:#DCD1BD}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--texto);background:var(--creme);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px}
+.w{max-width:1200px;margin-inline:auto;padding-inline:22px}
+.serif{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.01em}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.015em;line-height:1.05}
+h2{font-size:clamp(32px,4vw,52px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:2px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;transition:background-color .2s}
+.btn-cafe{background:var(--cafe);color:var(--creme)}.btn-cafe:hover{background:var(--cafe-2)}
+.btn-ouro{background:var(--ouro);color:#1E150D}.btn-ouro:hover{background:var(--ouro-claro)}
+.btn-traco{border:1.5px solid var(--cafe);color:var(--cafe);background:transparent}.btn-traco:hover{background:var(--creme-2)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.topo-site{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.96);border-bottom:1px solid var(--linha)}
+.topo-site .w{display:flex;align-items:center;gap:26px;min-height:76px}
+.logo{margin-right:auto}.logo img{height:68px;width:auto}
+.nav{display:none;gap:28px;font-size:15px}
+.nav a{text-decoration:none;color:var(--cinza)}.nav a:hover{color:var(--texto)}
+.tel{display:none;font-weight:700;text-decoration:none}
+@media(min-width:960px){.nav{display:flex}.tel{display:inline}}
+
+.hero{padding:48px 0 72px}
+.hero .w{display:grid;gap:36px}
+.ano{font-family:Fraunces,Georgia,serif;font-size:15px;color:var(--bordo);letter-spacing:.12em}
+.hero h1{font-size:clamp(44px,7vw,96px);margin-top:14px}
+.hero h1 i{font-style:italic;color:var(--bordo)}
+.hero .sub{font-size:19px;color:var(--cinza);margin-top:22px;max-width:40ch}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.hero-foto figcaption{font-size:14px;color:var(--cinza);margin-top:10px;font-style:italic;font-family:Fraunces,Georgia,serif}
+.hero-foto::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--ouro);z-index:-1}
+@media(min-width:980px){.hero{padding:72px 0 104px}.hero .w{grid-template-columns:1.15fr .85fr;gap:80px;align-items:center}}
+
+.frase{background:var(--cafe);color:var(--creme);padding:72px 0}
+.frase blockquote{font-family:Fraunces,Georgia,serif;font-size:clamp(26px,3.4vw,42px);line-height:1.2;max-width:24ch;font-style:italic}
+.frase p{margin-top:18px;color:var(--ouro-claro);font-size:15px;letter-spacing:.08em}
+
+.serv{padding:96px 0}
+.serv .topo-sec{display:grid;gap:14px;margin-bottom:48px}
+.serv .topo-sec p{color:var(--cinza);max-width:46ch}
+.serv ol{list-style:none;display:grid;gap:0;border-top:1px solid var(--cafe)}
+.serv li{padding:28px 0;border-bottom:1px solid var(--linha);display:grid;gap:8px}
+.serv li .n{font-family:Fraunces,Georgia,serif;font-style:italic;color:var(--ouro);font-size:20px}
+.serv li h3{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:26px}
+.serv li p{color:var(--cinza)}
+@media(min-width:900px){.serv .topo-sec{grid-template-columns:1fr 1fr;align-items:end}.serv ol{grid-template-columns:repeat(4,1fr)}.serv li{padding:32px 28px 36px 0;border-bottom:0;border-right:1px solid var(--linha)}.serv li+li{padding-left:28px}.serv li:last-child{border-right:0}}
+
+.obras{background:var(--creme-2);padding:96px 0}
+.obras .grid{display:grid;gap:16px;margin-top:40px}
+.obras figure img{width:100%;object-fit:cover;aspect-ratio:4/3}
+.obras figcaption{font-family:Fraunces,Georgia,serif;font-style:italic;color:var(--cinza);font-size:15px;margin-top:8px}
+@media(min-width:900px){.obras .grid{grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto}.obras .grid figure:first-child{grid-row:span 2}.obras .grid figure:first-child img{aspect-ratio:auto;height:calc(100% - 32px)}}
+
+.valores{padding:88px 0}
+.valores .w{display:grid;gap:28px}
+.valores ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 28px}
+.valores li{font-family:Fraunces,Georgia,serif;font-size:clamp(22px,2.6vw,32px);color:var(--cafe)}
+.valores li:nth-child(odd){color:var(--bordo);font-style:italic}
+@media(min-width:900px){.valores .w{grid-template-columns:.7fr 1.3fr;align-items:center}}
+
+.orc{background:var(--cafe);color:var(--creme);padding:96px 0}
+.orc .w{display:grid;gap:40px}
+.orc .intro{color:#D6C9B3;margin-top:14px;max-width:40ch}
+.orc dl{margin-top:30px;display:grid;gap:14px}
+.orc dt{font-size:13px;letter-spacing:.1em;color:var(--ouro-claro)}
+.orc dd a{color:#fff;font-weight:700}
+form{display:grid;gap:18px}
+fieldset{border:0}
+legend,label{font-weight:700;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid rgba(246,241,231,.35);cursor:pointer}
+.chips label:hover{border-color:var(--creme)}
+.chips input:checked+label{background:var(--ouro);border-color:var(--ouro);color:#1E150D;font-weight:700}
+.chips input:focus-visible+label{outline:3px solid var(--ouro-claro);outline-offset:3px}
+.campos{display:grid;gap:14px}
+.campo{display:grid;gap:6px}
+.campo input{font:inherit;font-size:16px;min-height:52px;padding:0 14px;border:0;border-bottom:1.5px solid rgba(246,241,231,.5);background:rgba(246,241,231,.06);color:#fff}
+.campo input:focus{outline:none;border-bottom-color:var(--ouro);background:rgba(246,241,231,.1)}
+.campo [aria-invalid=true]{border-bottom-color:#F08A7A}
+.erro{font-size:14px;color:#F5B1A6}.erro:empty{display:none}
+form .btn{width:100%;min-height:56px}
+#estado{font-size:14px;color:#BFAF95}
+#estado.ok{border:1px solid rgba(246,241,231,.3);padding:14px 16px;color:#fff;font-size:16px}
+@media(min-width:620px){.campos{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.orc .w{grid-template-columns:.9fr 1.1fr;gap:80px}}
+
+.rod{background:#1C140E;color:#A99A84;padding:44px 0 120px;font-size:15px}
+.rod .w{display:grid;gap:6px}
+.rod strong{color:var(--creme);font-family:Fraunces,Georgia,serif;font-weight:500;font-size:20px}
+.rod small{font-size:13px;color:#7E705D;margin-top:12px}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--creme);border-top:1px solid var(--linha)}
+.barra .btn{min-height:52px}
+@media(min-width:900px){.barra{display:none}.rod{padding-bottom:44px}}
+</style>
+</head>
+<body>
+{{TOPO}}
+<header class="topo-site">
+  <div class="w">
+    <a class="logo" href="#"><img src="data:image/png;base64,{{B64:construcoes-a-r-goncalves/img/logo.png}}" alt="Construções A.R. Gonçalves, Lda" width="170" height="113"></a>
+    <nav class="nav" aria-label="Secções"><a href="#servicos">Serviços</a><a href="#obras">Obras</a><a href="#orcamento">Contacto</a></nav>
+    <a class="tel" href="tel:+351963046692">963 046 692</a>
+  </div>
+</header>
+
+<section class="hero" aria-labelledby="titulo">
+  <div class="w">
+    <div>
+      <p class="ano">CONSTRUÇÃO CIVIL · VISEU · DESDE 1997</p>
+      <h1 id="titulo">Você sonha. <i>Nós construímos.</i></h1>
+      <p class="sub">Remodelações totais ou parciais, interiores chave na mão e construção de moradias e prédios, a partir de Moselos, Viseu.</p>
+      <div class="acoes"><a class="btn btn-cafe" href="#orcamento">Pedir orçamento</a><a class="btn btn-traco" href="#obras">Ver obras</a></div>
+    </div>
+    <figure class="hero-foto">
+      <img src="data:image/jpeg;base64,{{B64:construcoes-a-r-goncalves/img/sala.jpg}}" alt="Sala com lustres, lareira e chão de mármore numa obra da A.R. Gonçalves" width="900" height="1200">
+      <figcaption>Interior de uma obra da A.R. Gonçalves</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="frase" aria-label="A empresa">
+  <div class="w">
+    <blockquote>«A sua satisfação é o nosso objetivo principal.»</blockquote>
+    <p>CONSTRUÇÕES A.R. GONÇALVES, LDA · CRIADA EM 1997</p>
+  </div>
+</section>
+
+<section class="serv" id="servicos">
+  <div class="w">
+    <div class="topo-sec"><h2>O que fazemos</h2><p>Construção civil e remodelação, com assistência a edifícios por contrato.</p></div>
+    <ol>
+      <li><span class="n">i.</span><h3>Remodelações</h3><p>Totais ou parciais.</p></li>
+      <li><span class="n">ii.</span><h3>Chave na mão</h3><p>Desenvolvimento e reconstrução de interiores.</p></li>
+      <li><span class="n">iii.</span><h3>Construção</h3><p>Moradias e prédios.</p></li>
+      <li><span class="n">iv.</span><h3>Assistência</h3><p>Permanente, por contrato, a edifícios, escritórios e comércio.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="obras" id="obras">
+  <div class="w">
+    <h2>Algumas obras</h2>
+    <div class="grid">
+      <figure><img src="data:image/jpeg;base64,{{B64:construcoes-a-r-goncalves/img/ginasio.jpg}}" alt="Ginásio sob arcos de tijolo, com passadeira e máquinas" loading="lazy" width="1400" height="1050"><figcaption>Ginásio sob arcos de tijolo</figcaption></figure>
+      <figure><img src="data:image/jpeg;base64,{{B64:construcoes-a-r-goncalves/img/piscina.jpg}}" alt="Piscina interior com arcos de tijolo e espreguiçadeiras" loading="lazy" width="900" height="675"><figcaption>Piscina interior</figcaption></figure>
+      <figure><img src="data:image/jpeg;base64,{{B64:construcoes-a-r-goncalves/img/betonagem.jpg}}" alt="Betonagem em obra com camião autobetoneira e equipa" loading="lazy" width="900" height="675"><figcaption>Em obra: betonagem</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="valores" aria-labelledby="val">
+  <div class="w">
+    <h2 id="val">Como trabalhamos</h2>
+    <ul><li>Paixão</li><li>Flexibilidade</li><li>Seriedade</li><li>Planeamento</li><li>Honestidade</li><li>Transparência</li><li>Experiência</li></ul>
+  </div>
+</section>
+
+<section class="orc" id="orcamento">
+  <div class="w">
+    <div>
+      <h2>Fale connosco</h2>
+      <p class="intro">Conte-nos a obra que tem em mente. Num site real, este pedido chega ao e-mail da A.R. Gonçalves.</p>
+      <dl>
+        <div><dt>TELEFONE</dt><dd><a href="tel:+351963046692">963 046 692</a> · <a href="tel:+351232459454">232 459 454</a></dd></div>
+        <div><dt>E-MAIL</dt><dd><a href="mailto:construcoes.a.r.goncalves@gmail.com">construcoes.a.r.goncalves@gmail.com</a></dd></div>
+        <div><dt>MORADA</dt><dd>Rua Professor Dr. Elísio de Moura, n.º 9, Moselos, 3515-297 Viseu</dd></div>
+      </dl>
+    </div>
+    <form id="orcamento-form" novalidate>
+      <fieldset>
+        <legend>Que obra tem em mente?</legend>
+        <div class="chips">
+          <input type="radio" name="tipo" id="c1" checked><label for="c1">Remodelação</label>
+          <input type="radio" name="tipo" id="c2"><label for="c2">Construção</label>
+          <input type="radio" name="tipo" id="c3"><label for="c3">Interiores</label>
+          <input type="radio" name="tipo" id="c4"><label for="c4">Assistência</label>
+          <input type="radio" name="tipo" id="c5"><label for="c5">Outro</label>
+        </div>
+      </fieldset>
+      <div class="campos">
+        <div class="campo"><label for="nome">Nome</label><input id="nome" autocomplete="name"><span class="erro" id="nome-e"></span></div>
+        <div class="campo"><label for="tel">Telefone</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel"><span class="erro" id="tel-e"></span></div>
+      </div>
+      <button class="btn btn-ouro" type="submit">Pedir orçamento</button>
+      <p id="estado">Prévia de demonstração: este formulário ainda não envia dados.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="rod">
+  <div class="w">
+    <strong>Construções A.R. Gonçalves, Lda</strong>
+    <span>NIF PT 503 885 673 · Rua Professor Dr. Elísio de Moura, n.º 9, Moselos, 3515-297 Viseu</span>
+    <small>Prévia de demonstração preparada pela Buscaon com a informação e as fotografias públicas da A.R. Gonçalves. Não é o site oficial.</small>
+  </div>
+</footer>
+<nav class="barra" aria-label="Contacto rápido"><a class="btn btn-cafe" href="tel:+351963046692">Ligar</a><a class="btn btn-ouro" href="#orcamento">Pedir orçamento</a></nav>
+{{JS}}
+</body>
+</html>

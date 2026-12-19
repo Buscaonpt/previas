@@ -87,21 +87,28 @@ Se alguém respondeu a pedir para não ser contactado, Estado = "Não contactar"
 
 ## 4. Prévia
 
-1. Escolhe o modelo do nicho:
-   - `sistema/modelos/remodelacoes-obras.html`: remodelações, obras, pladur, pintura, caixilharia, eletricidade.
-   - `sistema/modelos/climatizacao-canalizacao.html`: climatização, ar condicionado, canalização, desentupimentos, aquecimento.
-2. Copia o modelo para `/<slug>/template.html` (slug: nome do negócio em minúsculas, sem acentos, com hífens) e adapta:
-   - Nome, telefone, morada, horário, serviços, zona, logótipo e fotos: **só dados reais e públicos do próprio negócio**. Nunca inventes avaliações, testemunhos, números, prémios, certificações ou promessas ("visita grátis", "garantia"). Se faltar um dado, usa texto neutro.
-   - Cores: procura a identidade visual do negócio (logótipo, Facebook, carrinhas, site antigo). Se houver cores claras, usa 2 ou 3 delas com bom contraste e regista em Notas "Cores da marca". Se não houver, usa a paleta do modelo e regista "Paleta do nicho".
-   - Fotos: usa as do próprio negócio (perfil Google via Outscraper, Facebook, site antigo), guardadas em `/<slug>/img/`. Se não houver, usa a imagem ilustrativa do modelo com a legenda "Imagem ilustrativa".
-   - Mantém **sempre** o aviso de prévia gratuita, o selo fixo, a marca de água e a faixa do topo, com o nome do negócio. Nunca os removas.
-   - Mantém o `noindex`.
-   - Varia ligeiramente o layout ou a paleta entre negócios do mesmo nicho na mesma zona, para não serem iguais.
-   - Segue as skills de design disponíveis (impeccable, ui-ux-pro-max, frontend-design) e evita os tiques de IA: cartões todos iguais, sombras duras, rótulos em maiúsculas, setas nos botões.
-3. Monta o ficheiro final: `python3 sistema/ferramentas/montar.py <slug>/template.html <slug>/index.html` (a partir da raiz do repositório).
-4. Tira as capturas: `python3 sistema/ferramentas/capturas.py <caminho absoluto>/<slug>/index.html <pasta>`. Abre as imagens e confirma que estão bem. Corrige o que estiver partido antes de publicar.
-5. Faz commit e push para `main` e confirma que `https://buscaonpt.github.io/previas/<slug>/` abre (espera 1 a 2 minutos).
-6. Escreve o link em P e o Estado "Prévia pronta".
+Cada prévia tem **estrutura própria**, pensada para aquele negócio. Não basta trocar cores e textos num modelo: duas prévias não podem ter o mesmo esqueleto (ordem das secções, tipo de topo, letra, forma de mostrar serviços e fotos).
+
+1. **Recolhe o material real do negócio** (guarda tudo em `/<slug>/img/`):
+   - Fotografias do perfil Google: `python3 sistema/ferramentas/fotos_google.py <place_id> <pasta>`. Abre-as e fica só com as do próprio negócio (fachada, loja, obras, carrinhas, equipa, antes e depois). Ignora fotos de outros negócios, mapas e Street View.
+   - Fotografias do site antigo (galeria, portfólio, obras) e do Facebook. No Facebook, a página `/<pagina>/photos` costuma abrir sem sessão e mostra a capa; a imagem de perfil (logótipo) está na meta `og:image` da página principal.
+   - Logótipo e cores: do site, do Facebook, do letreiro da loja ou das carrinhas. Usa 2 ou 3 cores com bom contraste e regista em Notas de onde vieram.
+   - Converte as fotos para JPG (900 a 1400 px de largura, qualidade ~78) para a página não ficar pesada.
+   - **Só dados e imagens reais e públicos do próprio negócio.** Nunca inventes avaliações, testemunhos, números, prémios, certificações ou promessas ("visita grátis", "garantia"). Se faltar um dado, usa texto neutro. Não há chave do Pexels: se o negócio não tiver nenhuma foto, faz um layout forte sem fotos (tipografia, cores e logótipo) ou usa `sistema/imagens/` com a legenda "Imagem ilustrativa"; nunca apresentes imagens de outros como trabalho do negócio. A geração de imagens (Higgsfield, HeyGen) só se houver créditos e sempre com a legenda "Imagem ilustrativa".
+2. **Escolhe a estrutura** a partir do que o negócio tem de mais forte. Os exemplos aprovados estão em `sistema/modelos/exemplos/` (lê-os antes de começar):
+   - `tecnico-escuro-megafasica.html`: topo escuro com foto, faixa de factos, áreas numeradas em grelha, mosaico de fotos da loja.
+   - `foto-inteira-antes-depois-revestlar.html`: foto de obra em ecrã inteiro, secção de antes e depois, lista de serviços com foto fixa, galeria, zonas.
+   - `editorial-serifado-ar-goncalves.html`: letra serifada, creme e dourado, frase da empresa em destaque, serviços em colunas, galeria assimétrica, valores.
+   - `paineis-coloridos-edr.html`: título com as áreas em várias cores, formulário no topo, painéis coloridos por área, foto larga da fachada.
+   - `loja-de-bairro-aquecinelas.html`: foto da loja a meio ecrã com os telefones grandes, serviços em linhas, "venha à loja" com a montra.
+   Combina e altera estas ideias; não copies um exemplo tal como está para outro negócio. Varia também a letra (em `sistema/fontes/`: archivo, barlow, space-grotesk, fraunces, manrope, bricolage-grotesque; podes descarregar outra do Google Fonts para `sistema/fontes/`).
+3. Escreve o corpo da página em `/<slug>/corpo.html` com `{{TOPO}}` logo a seguir a `<body>`, `{{JS}}` antes de `</body>`, `<meta name="robots" content="noindex, nofollow">`, um formulário com `id="orcamento-form"`, campos `nome` e `tel` (com `<span class="erro" id="nome-e">` e `id="tel-e"`) e um `<p id="estado">`. Imagens com `{{B64:<slug>/img/ficheiro.jpg}}`, `width`/`height` reais e `img{height:auto}` no CSS. Inclui a barra fixa de "Ligar" e "Pedir orçamento" no telemóvel.
+4. Junta a parte obrigatória (faixa do topo, aviso de prévia gratuita, selo fixo, marca de água e script do formulário, que nunca se removem): `python3 sistema/ferramentas/construir.py <slug>/corpo.html <slug> "<Nome curto>" "<cor escura>" "<cor de destaque>"`. Isto cria `<slug>/template.html`.
+5. Monta o ficheiro final: `python3 sistema/ferramentas/montar.py <slug>/template.html <slug>/index.html` (a partir da raiz do repositório).
+6. Tira as capturas: `python3 sistema/ferramentas/capturas.py <caminho absoluto>/<slug>/index.html <pasta>`. Vê também a página inteira no telemóvel (390 px) e no computador (1280 px): sem scroll horizontal, sem texto cortado nem botões partidos, fotos certas nas legendas certas. Corrige antes de publicar.
+7. Segue as skills de design disponíveis (impeccable, ui-ux-pro-max) e evita os tiques de IA: cartões todos iguais, sombras duras, setas nos botões.
+8. Faz commit e push para `main` e confirma que `https://buscaonpt.github.io/previas/<slug>/` abre (espera 1 a 2 minutos).
+9. Escreve o link em P, o Estado "Prévia pronta" e, em Notas, de onde vieram as fotos e as cores.
 
 ## 5. Rascunho do e-mail
 
