@@ -78,7 +78,10 @@ Faixas: Quente 70+, Morno 50 a 69, Frio abaixo de 50. Escreve como "70 (Quente)"
 
 ## 3. Que leads recebem prévia e rascunho
 
-Só leads com **Tipo de entidade = Sociedade** e **e-mail público**, com situação Sem site, Só redes ou Site fraco. Os outros ficam na folha com Notas "Abordar por telefone" (nome individual ou desconhecido) ou "Sem e-mail".
+Todos os leads com situação Sem site, Só redes ou Site fraco, **qualquer que seja o tipo de entidade** (sociedade, nome individual ou desconhecido). Não se descarta ninguém por não ser sociedade nem por não ter e-mail.
+- Com e-mail público: prévia e rascunho do e-mail.
+- Sem e-mail público: prévia, sem rascunho. Notas "Abordar por telefone" e Estado "Prévia pronta", para a Giuliana ligar e enviar o link da prévia por SMS ou WhatsApp.
+- O tipo de entidade continua a ser registado em H (e conta só como informação).
 
 Se alguém respondeu a pedir para não ser contactado, Estado = "Não contactar" e nunca mais se cria rascunho para esse negócio.
 
